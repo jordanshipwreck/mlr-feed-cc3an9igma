@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Tue, 08 Dec 2026 16:12:27 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:12:38 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,5 +18,17 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 8, 2026</title>
+    <description><![CDATA[Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build's multiplayer cloud agents, Antigravity's Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.]]></description>
+    <itunes:summary>Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build's multiplayer cloud agents, Antigravity's Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.</itunes:summary>
+    <pubDate>Tue, 08 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-08</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-08/morning-limit-reset-2026-12-08.mp3" length="11059244" type="audio/mpeg"/>
+    <itunes:duration>9:13</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover.jpg"/>
+  </item>
 </channel>
 </rss>
