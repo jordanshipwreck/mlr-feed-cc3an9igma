@@ -8,13 +8,13 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Tue, 08 Dec 2026 16:48:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:58:41 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
   <itunes:explicit>true</itunes:explicit>
-  <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v5.jpg"/>
-  <image><url>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v5.jpg</url><title>Morning Limit Reset</title><link>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/</link></image>
+  <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v6.jpg"/>
+  <image><url>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v6.jpg</url><title>Morning Limit Reset</title><link>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/</link></image>
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
@@ -28,7 +28,7 @@
     <itunes:duration>9:13</itunes:duration>
     <itunes:explicit>true</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
-    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v5.jpg"/>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v6.jpg"/>
   </item>
 </channel>
 </rss>
