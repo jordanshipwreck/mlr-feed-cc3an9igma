@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Morning Limit Reset</title>
+  <link>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/</link>
+  <atom:link href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
+  <copyright>© Jordan Stapp</copyright>
+  <generator>mlr publish_episode.sh</generator>
+  <lastBuildDate>Tue, 08 Dec 2026 16:12:27 +0000</lastBuildDate>
+  <itunes:author>Jordan Stapp</itunes:author>
+  <itunes:type>episodic</itunes:type>
+  <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
+  <itunes:explicit>true</itunes:explicit>
+  <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover.jpg"/>
+  <image><url>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover.jpg</url><title>Morning Limit Reset</title><link>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/</link></image>
+  <itunes:category text="Technology"/>
+  <itunes:block>yes</itunes:block>
+  <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+</channel>
+</rss>
