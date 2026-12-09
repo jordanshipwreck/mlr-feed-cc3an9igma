@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "bytes": 12590542,
+    "duration": 629.498776,
+    "description": "Wednesday, December 9. Opus and Astra cover Anthropic's workload authorization grants for Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI's coordinated vulnerability response, SPECTER3, and the fun closers Just Add Z and a rewired AirPlay amp."
+  },
+  {
     "date": "2026-12-08",
     "bytes": 11059244,
     "duration": 552.933878,
