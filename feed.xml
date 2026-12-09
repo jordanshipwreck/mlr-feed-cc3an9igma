@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
   <title>Morning Limit Reset</title>
   <link>https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/</link>
@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Wed, 09 Dec 2026 06:37:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:18:58 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -19,8 +19,42 @@
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
   <item>
+    <title>Morning Limit Reset · Dec 9, 2026 (v2)</title>
+    <description><![CDATA[<p>Wednesday, December 9, version two: steadier voices, a new Gemini intro, more back-and-forth on each story, and chapters with a slide for every story. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude Managed Agents get their own identity<br/>01:39 Codex CLI 0.175: Cloud tasks from scripts<br/>02:25 Claude Code 2.1.340: background computer use<br/>03:15 OpenRouter State of AI 2026<br/>04:42 vLLM 0.35.0<br/>05:20 Earshot: speech-to-text in a browser tab<br/>06:02 Sage-Evolve-35B<br/>06:25 Nano Banana 3: images in layers<br/>07:19 Repo radar: Basalt, OpenCLI, OpenWorker<br/>08:04 Anthropic limits crypto-breaking work<br/>08:47 NemesIIS: patch .NET Framework<br/>09:20 SPECTER3: embeddings for papers and patents<br/>09:37 Just Add Z: pictures to 3D characters<br/>10:05 A $25 AirPlay amp, rewired with Claude</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506</a></p>]]></description>
+    <content:encoded><![CDATA[<p>Wednesday, December 9, version two: steadier voices, a new Gemini intro, more back-and-forth on each story, and chapters with a slide for every story. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude Managed Agents get their own identity<br/>01:39 Codex CLI 0.175: Cloud tasks from scripts<br/>02:25 Claude Code 2.1.340: background computer use<br/>03:15 OpenRouter State of AI 2026<br/>04:42 vLLM 0.35.0<br/>05:20 Earshot: speech-to-text in a browser tab<br/>06:02 Sage-Evolve-35B<br/>06:25 Nano Banana 3: images in layers<br/>07:19 Repo radar: Basalt, OpenCLI, OpenWorker<br/>08:04 Anthropic limits crypto-breaking work<br/>08:47 NemesIIS: patch .NET Framework<br/>09:20 SPECTER3: embeddings for papers and patents<br/>09:37 Just Add Z: pictures to 3D characters<br/>10:05 A $25 AirPlay amp, rewired with Claude</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506</a></p>]]></content:encoded>
+    <itunes:summary>Wednesday, December 9, version two: steadier voices, a new Gemini intro, more back-and-forth on each story, and chapters with a slide for every story. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.
+
+Chapters
+00:00 Intro
+00:12 Claude Managed Agents get their own identity
+01:39 Codex CLI 0.175: Cloud tasks from scripts
+02:25 Claude Code 2.1.340: background computer use
+03:15 OpenRouter State of AI 2026
+04:42 vLLM 0.35.0
+05:20 Earshot: speech-to-text in a browser tab
+06:02 Sage-Evolve-35B
+06:25 Nano Banana 3: images in layers
+07:19 Repo radar: Basalt, OpenCLI, OpenWorker
+08:04 Anthropic limits crypto-breaking work
+08:47 NemesIIS: patch .NET Framework
+09:20 SPECTER3: embeddings for papers and patents
+09:37 Just Add Z: pictures to 3D characters
+10:05 A $25 AirPlay amp, rewired with Claude
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506</itunes:summary>
+    <pubDate>Wed, 09 Dec 2026 07:18:51 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-09-v2</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09-v2.mp3" length="16002254" type="audio/mpeg"/>
+    <itunes:duration>10:48</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-09-v2.json" type="application/json+chapters"/>
+  </item>
+  <item>
     <title>Morning Limit Reset · Dec 9, 2026</title>
-    <description><![CDATA[Wednesday, December 9. Opus and Astra cover Anthropic's workload authorization grants for Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI's coordinated vulnerability response, SPECTER3, and the fun closers Just Add Z and a rewired AirPlay amp.]]></description>
+    <description><![CDATA[<p>Wednesday, December 9. Opus and Astra cover Anthropic&#x27;s workload authorization grants for Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI&#x27;s coordinated vulnerability response, SPECTER3, and the fun closers Just Add Z and a rewired AirPlay amp.</p>]]></description>
+    <content:encoded><![CDATA[<p>Wednesday, December 9. Opus and Astra cover Anthropic&#x27;s workload authorization grants for Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI&#x27;s coordinated vulnerability response, SPECTER3, and the fun closers Just Add Z and a rewired AirPlay amp.</p>]]></content:encoded>
     <itunes:summary>Wednesday, December 9. Opus and Astra cover Anthropic's workload authorization grants for Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI's coordinated vulnerability response, SPECTER3, and the fun closers Just Add Z and a rewired AirPlay amp.</itunes:summary>
     <pubDate>Wed, 09 Dec 2026 04:00:00 -0600</pubDate>
     <guid isPermaLink="false">mlr-2026-12-09</guid>
@@ -32,7 +66,8 @@
   </item>
   <item>
     <title>Morning Limit Reset · Dec 8, 2026</title>
-    <description><![CDATA[Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build's multiplayer cloud agents, Antigravity's Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.]]></description>
+    <description><![CDATA[<p>Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build&#x27;s multiplayer cloud agents, Antigravity&#x27;s Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.</p>]]></description>
+    <content:encoded><![CDATA[<p>Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build&#x27;s multiplayer cloud agents, Antigravity&#x27;s Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.</p>]]></content:encoded>
     <itunes:summary>Tuesday, December 8. Opus and Astra cover Codex Capture and Composer predictions, Claude Code 2.1.339, Grok Build's multiplayer cloud agents, Antigravity's Dec 8 release, the Interoperable Context pledge, Hugging Face Harness Adapters, Cohere Transcribe 2, Ling-3.2-flash, oMLX and Magnitude, Wan 4, the repo radar, and the HashiCorp and TeamViewer security news.</itunes:summary>
     <pubDate>Tue, 08 Dec 2026 04:00:00 -0600</pubDate>
     <guid isPermaLink="false">mlr-2026-12-08</guid>
