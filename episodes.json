@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "bytes": 15888609,
+    "duration": 657.71102,
+    "description": "Thursday, December 10. Opus and Astra cover Claude's async tools, the Google AI Ultra plan inside third-party coding agents, Claude Code 2.1.341, Google's ADK for Kotlin 2.0, datasette-llama-server, Darwin-35B-ZTC-ColdWeight, FLUX 3.1 Video, Ideogram 4.6 Dev open weights, the Hindsight repo radar, the HashiCorp HCP Terraform update, Theta, and the fun closers llm.asm and iDroid.\n\nChapters\n00:00 Intro\n00:12 Claude async tools: Claude keeps working\n01:30 Google AI Ultra plan inside third-party coding agents\n02:32 Claude Code 2.1.341: sandbox hides saved logins\n03:18 ADK for Kotlin 2.0: graph-based workflows\n04:07 datasette-llama-server: llama.cpp inside Datasette\n04:57 Darwin-35B-ZTC-ColdWeight: thinking where it's unsure\n05:53 FLUX 3.1 Video: reference-to-video with sound\n06:56 Ideogram 4.6 Dev: open-weights image editing\n07:50 Repo radar: Hindsight, Magnitude, Unsloth\n08:21 HashiCorp: unauthorized access inside HCP Terraform\n08:59 Theta: a foundation model trained on weights\n09:36 llm.asm: Qwen4 on a bare-metal RTX 3090\n10:20 iDroid: iOS inside an Android app\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a",
+    "asset": "morning-limit-reset-2026-12-10.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-10.json"
+  },
+  {
     "id": "2026-12-09-v2",
     "date": "2026-12-09",
     "bytes": 16002254,

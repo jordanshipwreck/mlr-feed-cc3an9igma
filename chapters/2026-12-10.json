@@ -1,0 +1,89 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a"
+  },
+  {
+   "startTime": 12.89,
+   "title": "Claude async tools: Claude keeps working",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch01.jpg",
+   "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+  },
+  {
+   "startTime": 90.73,
+   "title": "Google AI Ultra plan inside third-party coding agents",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch02.jpg",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+   "startTime": 152.55,
+   "title": "Claude Code 2.1.341: sandbox hides saved logins",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch03.jpg",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+  },
+  {
+   "startTime": 198.39,
+   "title": "ADK for Kotlin 2.0: graph-based workflows",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch04.jpg",
+   "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
+  },
+  {
+   "startTime": 247.01,
+   "title": "datasette-llama-server: llama.cpp inside Datasette",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch05.jpg",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+  },
+  {
+   "startTime": 297.29,
+   "title": "Darwin-35B-ZTC-ColdWeight: thinking where it's unsure",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch06.jpg",
+   "url": "https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight"
+  },
+  {
+   "startTime": 353.0,
+   "title": "FLUX 3.1 Video: reference-to-video with sound",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch07.jpg",
+   "url": "https://bfl.ai/blog/flux-3-1-video"
+  },
+  {
+   "startTime": 416.04,
+   "title": "Ideogram 4.6 Dev: open-weights image editing",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch08.jpg",
+   "url": "https://ideogram.ai/models/4.6-dev/"
+  },
+  {
+   "startTime": 470.48,
+   "title": "Repo radar: Hindsight, Magnitude, Unsloth",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch09.jpg",
+   "url": "https://github.com/trending?since=daily"
+  },
+  {
+   "startTime": 501.76,
+   "title": "HashiCorp: unauthorized access inside HCP Terraform",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch10.jpg",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+  },
+  {
+   "startTime": 539.7,
+   "title": "Theta: a foundation model trained on weights",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch11.jpg",
+   "url": "https://weightspacelabs.ai/theta/"
+  },
+  {
+   "startTime": 576.14,
+   "title": "llm.asm: Qwen4 on a bare-metal RTX 3090",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch12.jpg",
+   "url": "https://github.com/alesha-pro/llm.asm"
+  },
+  {
+   "startTime": 620.59,
+   "title": "iDroid: iOS inside an Android app",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/2026-12-10-ch13.jpg",
+   "url": "https://github.com/tiann/iDroid"
+  }
+ ]
+}

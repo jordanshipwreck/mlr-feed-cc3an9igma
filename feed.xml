@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Wed, 09 Dec 2026 13:18:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:03:57 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,38 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 10, 2026</title>
+    <description><![CDATA[<p>Thursday, December 10. Opus and Astra cover Claude&#x27;s async tools, the Google AI Ultra plan inside third-party coding agents, Claude Code 2.1.341, Google&#x27;s ADK for Kotlin 2.0, datasette-llama-server, Darwin-35B-ZTC-ColdWeight, FLUX 3.1 Video, Ideogram 4.6 Dev open weights, the Hindsight repo radar, the HashiCorp HCP Terraform update, Theta, and the fun closers llm.asm and iDroid.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude async tools: Claude keeps working<br/>01:30 Google AI Ultra plan inside third-party coding agents<br/>02:32 Claude Code 2.1.341: sandbox hides saved logins<br/>03:18 ADK for Kotlin 2.0: graph-based workflows<br/>04:07 datasette-llama-server: llama.cpp inside Datasette<br/>04:57 Darwin-35B-ZTC-ColdWeight: thinking where it&#x27;s unsure<br/>05:53 FLUX 3.1 Video: reference-to-video with sound<br/>06:56 Ideogram 4.6 Dev: open-weights image editing<br/>07:50 Repo radar: Hindsight, Magnitude, Unsloth<br/>08:21 HashiCorp: unauthorized access inside HCP Terraform<br/>08:59 Theta: a foundation model trained on weights<br/>09:36 llm.asm: Qwen4 on a bare-metal RTX 3090<br/>10:20 iDroid: iOS inside an Android app</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a</a></p>]]></description>
+    <content:encoded><![CDATA[<p>Thursday, December 10. Opus and Astra cover Claude&#x27;s async tools, the Google AI Ultra plan inside third-party coding agents, Claude Code 2.1.341, Google&#x27;s ADK for Kotlin 2.0, datasette-llama-server, Darwin-35B-ZTC-ColdWeight, FLUX 3.1 Video, Ideogram 4.6 Dev open weights, the Hindsight repo radar, the HashiCorp HCP Terraform update, Theta, and the fun closers llm.asm and iDroid.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude async tools: Claude keeps working<br/>01:30 Google AI Ultra plan inside third-party coding agents<br/>02:32 Claude Code 2.1.341: sandbox hides saved logins<br/>03:18 ADK for Kotlin 2.0: graph-based workflows<br/>04:07 datasette-llama-server: llama.cpp inside Datasette<br/>04:57 Darwin-35B-ZTC-ColdWeight: thinking where it&#x27;s unsure<br/>05:53 FLUX 3.1 Video: reference-to-video with sound<br/>06:56 Ideogram 4.6 Dev: open-weights image editing<br/>07:50 Repo radar: Hindsight, Magnitude, Unsloth<br/>08:21 HashiCorp: unauthorized access inside HCP Terraform<br/>08:59 Theta: a foundation model trained on weights<br/>09:36 llm.asm: Qwen4 on a bare-metal RTX 3090<br/>10:20 iDroid: iOS inside an Android app</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a</a></p>]]></content:encoded>
+    <itunes:summary>Thursday, December 10. Opus and Astra cover Claude's async tools, the Google AI Ultra plan inside third-party coding agents, Claude Code 2.1.341, Google's ADK for Kotlin 2.0, datasette-llama-server, Darwin-35B-ZTC-ColdWeight, FLUX 3.1 Video, Ideogram 4.6 Dev open weights, the Hindsight repo radar, the HashiCorp HCP Terraform update, Theta, and the fun closers llm.asm and iDroid.
+
+Chapters
+00:00 Intro
+00:12 Claude async tools: Claude keeps working
+01:30 Google AI Ultra plan inside third-party coding agents
+02:32 Claude Code 2.1.341: sandbox hides saved logins
+03:18 ADK for Kotlin 2.0: graph-based workflows
+04:07 datasette-llama-server: llama.cpp inside Datasette
+04:57 Darwin-35B-ZTC-ColdWeight: thinking where it's unsure
+05:53 FLUX 3.1 Video: reference-to-video with sound
+06:56 Ideogram 4.6 Dev: open-weights image editing
+07:50 Repo radar: Hindsight, Magnitude, Unsloth
+08:21 HashiCorp: unauthorized access inside HCP Terraform
+08:59 Theta: a foundation model trained on weights
+09:36 llm.asm: Qwen4 on a bare-metal RTX 3090
+10:20 iDroid: iOS inside an Android app
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a</itunes:summary>
+    <pubDate>Thu, 10 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-10</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-10/morning-limit-reset-2026-12-10.mp3" length="15888609" type="audio/mpeg"/>
+    <itunes:duration>10:58</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-10.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 9, 2026 (v2)</title>
     <description><![CDATA[<p>Wednesday, December 9, version two: steadier voices, a new Gemini intro, more back-and-forth on each story, and chapters with a slide for every story. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude Managed Agents get their own identity<br/>01:39 Codex CLI 0.175: Cloud tasks from scripts<br/>02:25 Claude Code 2.1.340: background computer use<br/>03:15 OpenRouter State of AI 2026<br/>04:42 vLLM 0.35.0<br/>05:20 Earshot: speech-to-text in a browser tab<br/>06:02 Sage-Evolve-35B<br/>06:25 Nano Banana 3: images in layers<br/>07:19 Repo radar: Basalt, OpenCLI, OpenWorker<br/>08:04 Anthropic limits crypto-breaking work<br/>08:47 NemesIIS: patch .NET Framework<br/>09:20 SPECTER3: embeddings for papers and patents<br/>09:37 Just Add Z: pictures to 3D characters<br/>10:05 A $25 AirPlay amp, rewired with Claude</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0eb9def3-d295-499e-bd0e-5680c2c6d506</a></p>]]></description>
