@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Thu, 10 Dec 2026 07:03:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:10:39 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,66 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 11, 2026</title>
+    <description><![CDATA[<p>Morning Limit Reset for Friday, December 11, 2026, covering Thursday, December 10. Claude Duet comes out of research preview and can drive Claude Code. Anthropic&#x27;s risk report names Model 7 and pushes its next pretraining run to January. Google ships Gemini Transcribe 1 and AlphaFold Kinome, and GPT-6.2 Astra builds its own cryo-EM pipeline. Also: Claude Code 2.1.345, Codex 0.177, Copilot programmatic tool calling, Hermes Agent 1.0.1 and Proof Finder, Dexter-1, Qwen-SVG, the next Olmo, diffusion LMs from Zyphra and Black Forest Labs, Gemini glasses, the chip selloff, GitLab&#x27;s hidden agent prompt, unpatched orjson, open-weight bills, context-mode and more.</p><p>Chapters<br/>00:00 Intro<br/>00:08 Claude Duet is out of research preview<br/>01:20 Anthropic risk update: Model 7<br/>02:26 Claude also shipped<br/>02:47 Gemini Transcribe 1 and Transcribe Live 1<br/>03:39 Google app round: Chrome skills and more<br/>04:15 AlphaFold Kinome<br/>04:27 GPT-6.2 Astra builds its own cryo-EM pipeline<br/>04:59 Grok Bot on Apple Watch<br/>05:11 Claude Code 2.1.345<br/>05:56 Codex CLI 0.177<br/>06:12 GitHub Copilot programmatic tool calling<br/>06:40 Hermes Agent v1.0.1<br/>07:01 Proof Finder: Lean 4 proofs in Hermes<br/>07:44 Framework roundup: LangChain 1.6 and more<br/>07:57 Dexter-1: open computer-use model<br/>08:24 Qwen-SVG: everything as code<br/>09:03 Next Olmo: 72.6B MoE, 4.1B active<br/>09:39 Diffusion LMs: ZAYA1.5 and Flung 8B<br/>10:08 Unsloth Qwen4 speedups<br/>10:23 ChatGPT Images merch and Gemini custom styles<br/>10:48 Black Forest Labs buys mimic robotics<br/>11:00 Google&#x27;s Gemini glasses go on sale<br/>11:10 Nvidia keeps ownership; Nscale pauses<br/>11:45 Open-weight AI under pressure<br/>12:20 GitHub Sponsors ate a whole donation<br/>12:34 Godot 4.8<br/>12:41 context-mode keeps tool output out of context<br/>13:18 Zed&#x27;s GPUI framework<br/>13:24 LangBot: agents in your chat apps<br/>13:35 MiniMax Code<br/>13:57 Rapid-fire repos<br/>14:30 Reddit roundup<br/>15:29 AI stock market<br/>16:16 GitLab&#x27;s hidden agent prompt<br/>16:55 Unpatched orjson vulnerabilities<br/>17:20 Windows exploited; Cyber Command breached<br/>17:32 Pretraining data and misalignment<br/>17:53 DeepSeek IPO; Dario is Person of the Year<br/>18:05 Tech roundup<br/>18:24 Evangelion UI<br/>18:42 A hometown browser game, built by voice</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d</a></p>]]></description>
+    <content:encoded><![CDATA[<p>Morning Limit Reset for Friday, December 11, 2026, covering Thursday, December 10. Claude Duet comes out of research preview and can drive Claude Code. Anthropic&#x27;s risk report names Model 7 and pushes its next pretraining run to January. Google ships Gemini Transcribe 1 and AlphaFold Kinome, and GPT-6.2 Astra builds its own cryo-EM pipeline. Also: Claude Code 2.1.345, Codex 0.177, Copilot programmatic tool calling, Hermes Agent 1.0.1 and Proof Finder, Dexter-1, Qwen-SVG, the next Olmo, diffusion LMs from Zyphra and Black Forest Labs, Gemini glasses, the chip selloff, GitLab&#x27;s hidden agent prompt, unpatched orjson, open-weight bills, context-mode and more.</p><p>Chapters<br/>00:00 Intro<br/>00:08 Claude Duet is out of research preview<br/>01:20 Anthropic risk update: Model 7<br/>02:26 Claude also shipped<br/>02:47 Gemini Transcribe 1 and Transcribe Live 1<br/>03:39 Google app round: Chrome skills and more<br/>04:15 AlphaFold Kinome<br/>04:27 GPT-6.2 Astra builds its own cryo-EM pipeline<br/>04:59 Grok Bot on Apple Watch<br/>05:11 Claude Code 2.1.345<br/>05:56 Codex CLI 0.177<br/>06:12 GitHub Copilot programmatic tool calling<br/>06:40 Hermes Agent v1.0.1<br/>07:01 Proof Finder: Lean 4 proofs in Hermes<br/>07:44 Framework roundup: LangChain 1.6 and more<br/>07:57 Dexter-1: open computer-use model<br/>08:24 Qwen-SVG: everything as code<br/>09:03 Next Olmo: 72.6B MoE, 4.1B active<br/>09:39 Diffusion LMs: ZAYA1.5 and Flung 8B<br/>10:08 Unsloth Qwen4 speedups<br/>10:23 ChatGPT Images merch and Gemini custom styles<br/>10:48 Black Forest Labs buys mimic robotics<br/>11:00 Google&#x27;s Gemini glasses go on sale<br/>11:10 Nvidia keeps ownership; Nscale pauses<br/>11:45 Open-weight AI under pressure<br/>12:20 GitHub Sponsors ate a whole donation<br/>12:34 Godot 4.8<br/>12:41 context-mode keeps tool output out of context<br/>13:18 Zed&#x27;s GPUI framework<br/>13:24 LangBot: agents in your chat apps<br/>13:35 MiniMax Code<br/>13:57 Rapid-fire repos<br/>14:30 Reddit roundup<br/>15:29 AI stock market<br/>16:16 GitLab&#x27;s hidden agent prompt<br/>16:55 Unpatched orjson vulnerabilities<br/>17:20 Windows exploited; Cyber Command breached<br/>17:32 Pretraining data and misalignment<br/>17:53 DeepSeek IPO; Dario is Person of the Year<br/>18:05 Tech roundup<br/>18:24 Evangelion UI<br/>18:42 A hometown browser game, built by voice</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d</a></p>]]></content:encoded>
+    <itunes:summary>Morning Limit Reset for Friday, December 11, 2026, covering Thursday, December 10. Claude Duet comes out of research preview and can drive Claude Code. Anthropic's risk report names Model 7 and pushes its next pretraining run to January. Google ships Gemini Transcribe 1 and AlphaFold Kinome, and GPT-6.2 Astra builds its own cryo-EM pipeline. Also: Claude Code 2.1.345, Codex 0.177, Copilot programmatic tool calling, Hermes Agent 1.0.1 and Proof Finder, Dexter-1, Qwen-SVG, the next Olmo, diffusion LMs from Zyphra and Black Forest Labs, Gemini glasses, the chip selloff, GitLab's hidden agent prompt, unpatched orjson, open-weight bills, context-mode and more.
+
+Chapters
+00:00 Intro
+00:08 Claude Duet is out of research preview
+01:20 Anthropic risk update: Model 7
+02:26 Claude also shipped
+02:47 Gemini Transcribe 1 and Transcribe Live 1
+03:39 Google app round: Chrome skills and more
+04:15 AlphaFold Kinome
+04:27 GPT-6.2 Astra builds its own cryo-EM pipeline
+04:59 Grok Bot on Apple Watch
+05:11 Claude Code 2.1.345
+05:56 Codex CLI 0.177
+06:12 GitHub Copilot programmatic tool calling
+06:40 Hermes Agent v1.0.1
+07:01 Proof Finder: Lean 4 proofs in Hermes
+07:44 Framework roundup: LangChain 1.6 and more
+07:57 Dexter-1: open computer-use model
+08:24 Qwen-SVG: everything as code
+09:03 Next Olmo: 72.6B MoE, 4.1B active
+09:39 Diffusion LMs: ZAYA1.5 and Flung 8B
+10:08 Unsloth Qwen4 speedups
+10:23 ChatGPT Images merch and Gemini custom styles
+10:48 Black Forest Labs buys mimic robotics
+11:00 Google's Gemini glasses go on sale
+11:10 Nvidia keeps ownership; Nscale pauses
+11:45 Open-weight AI under pressure
+12:20 GitHub Sponsors ate a whole donation
+12:34 Godot 4.8
+12:41 context-mode keeps tool output out of context
+13:18 Zed's GPUI framework
+13:24 LangBot: agents in your chat apps
+13:35 MiniMax Code
+13:57 Rapid-fire repos
+14:30 Reddit roundup
+15:29 AI stock market
+16:16 GitLab's hidden agent prompt
+16:55 Unpatched orjson vulnerabilities
+17:20 Windows exploited; Cyber Command breached
+17:32 Pretraining data and misalignment
+17:53 DeepSeek IPO; Dario is Person of the Year
+18:05 Tech roundup
+18:24 Evangelion UI
+18:42 A hometown browser game, built by voice
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d</itunes:summary>
+    <pubDate>Fri, 11 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-11</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/morning-limit-reset-2026-12-11.mp3" length="29754912" type="audio/mpeg"/>
+    <itunes:duration>19:12</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-11.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 10, 2026</title>
     <description><![CDATA[<p>Thursday, December 10. Opus and Astra cover Claude&#x27;s async tools, the Google AI Ultra plan inside third-party coding agents, Claude Code 2.1.341, Google&#x27;s ADK for Kotlin 2.0, datasette-llama-server, Darwin-35B-ZTC-ColdWeight, FLUX 3.1 Video, Ideogram 4.6 Dev open weights, the Hindsight repo radar, the HashiCorp HCP Terraform update, Theta, and the fun closers llm.asm and iDroid.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude async tools: Claude keeps working<br/>01:30 Google AI Ultra plan inside third-party coding agents<br/>02:32 Claude Code 2.1.341: sandbox hides saved logins<br/>03:18 ADK for Kotlin 2.0: graph-based workflows<br/>04:07 datasette-llama-server: llama.cpp inside Datasette<br/>04:57 Darwin-35B-ZTC-ColdWeight: thinking where it&#x27;s unsure<br/>05:53 FLUX 3.1 Video: reference-to-video with sound<br/>06:56 Ideogram 4.6 Dev: open-weights image editing<br/>07:50 Repo radar: Hindsight, Magnitude, Unsloth<br/>08:21 HashiCorp: unauthorized access inside HCP Terraform<br/>08:59 Theta: a foundation model trained on weights<br/>09:36 llm.asm: Qwen4 on a bare-metal RTX 3090<br/>10:20 iDroid: iOS inside an Android app</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/8f826a87-9641-461f-8538-faf9a5935e4a</a></p>]]></description>

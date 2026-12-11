@@ -1,0 +1,257 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d"
+  },
+  {
+   "startTime": 8.27,
+   "title": "Claude Duet is out of research preview",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch01.jpg",
+   "url": "https://claude.com/blog/claude-duet"
+  },
+  {
+   "startTime": 80.4,
+   "title": "Anthropic risk update: Model 7",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch02.jpg",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "startTime": 146.98,
+   "title": "Claude also shipped",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch03.jpg",
+   "url": "https://claude.com/changelog"
+  },
+  {
+   "startTime": 167.02,
+   "title": "Gemini Transcribe 1 and Transcribe Live 1",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch04.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+   "startTime": 219.92,
+   "title": "Google app round: Chrome skills and more",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch05.jpg",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  },
+  {
+   "startTime": 255.54,
+   "title": "AlphaFold Kinome",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch06.jpg",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  {
+   "startTime": 267.07,
+   "title": "GPT-6.2 Astra builds its own cryo-EM pipeline",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch07.jpg",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+  {
+   "startTime": 299.69,
+   "title": "Grok Bot on Apple Watch",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch08.jpg",
+   "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/"
+  },
+  {
+   "startTime": 311.35,
+   "title": "Claude Code 2.1.345",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch09.jpg",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+  },
+  {
+   "startTime": 356.55,
+   "title": "Codex CLI 0.177",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch10.jpg",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+  },
+  {
+   "startTime": 372.45,
+   "title": "GitHub Copilot programmatic tool calling",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch11.jpg",
+   "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+  },
+  {
+   "startTime": 400.19,
+   "title": "Hermes Agent v1.0.1",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch12.jpg",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1"
+  },
+  {
+   "startTime": 421.65,
+   "title": "Proof Finder: Lean 4 proofs in Hermes",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch13.jpg",
+   "url": "https://hermesagent.com/marketplace/proof-finder"
+  },
+  {
+   "startTime": 464.17,
+   "title": "Framework roundup: LangChain 1.6 and more",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch14.jpg",
+   "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0"
+  },
+  {
+   "startTime": 477.53,
+   "title": "Dexter-1: open computer-use model",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch15.jpg",
+   "url": "https://steelmanlabs.com/blog/dexter-1-08b"
+  },
+  {
+   "startTime": 504.23,
+   "title": "Qwen-SVG: everything as code",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch16.jpg",
+   "url": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  {
+   "startTime": 543.54,
+   "title": "Next Olmo: 72.6B MoE, 4.1B active",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch17.jpg",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+  },
+  {
+   "startTime": 579.44,
+   "title": "Diffusion LMs: ZAYA1.5 and Flung 8B",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch18.jpg",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+  },
+  {
+   "startTime": 608.44,
+   "title": "Unsloth Qwen4 speedups",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch19.jpg",
+   "url": "https://github.com/unslothai/unsloth/releases"
+  },
+  {
+   "startTime": 623.42,
+   "title": "ChatGPT Images merch and Gemini custom styles",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch20.jpg",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "startTime": 648.62,
+   "title": "Black Forest Labs buys mimic robotics",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch21.jpg",
+   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+  },
+  {
+   "startTime": 660.81,
+   "title": "Google's Gemini glasses go on sale",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch22.jpg",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+  },
+  {
+   "startTime": 670.51,
+   "title": "Nvidia keeps ownership; Nscale pauses",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch23.jpg",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+   "startTime": 705.09,
+   "title": "Open-weight AI under pressure",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch24.jpg",
+   "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation"
+  },
+  {
+   "startTime": 740.17,
+   "title": "GitHub Sponsors ate a whole donation",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch25.jpg",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+  },
+  {
+   "startTime": 754.75,
+   "title": "Godot 4.8",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch26.jpg",
+   "url": "https://godotengine.org/releases/4.8/"
+  },
+  {
+   "startTime": 761.77,
+   "title": "context-mode keeps tool output out of context",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch27.jpg",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "startTime": 798.09,
+   "title": "Zed's GPUI framework",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch28.jpg",
+   "url": "https://github.com/zed-industries/gpui"
+  },
+  {
+   "startTime": 804.33,
+   "title": "LangBot: agents in your chat apps",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch29.jpg",
+   "url": "https://github.com/langbot-app/LangBot"
+  },
+  {
+   "startTime": 815.65,
+   "title": "MiniMax Code",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch30.jpg",
+   "url": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+   "startTime": 837.79,
+   "title": "Rapid-fire repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch31.jpg",
+   "url": "https://github.com/trending?since=daily"
+  },
+  {
+   "startTime": 870.15,
+   "title": "Reddit roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch32.jpg",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/im_doing_my_part/"
+  },
+  {
+   "startTime": 929.1,
+   "title": "AI stock market",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch33.jpg",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+  },
+  {
+   "startTime": 976.74,
+   "title": "GitLab's hidden agent prompt",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch34.jpg",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+  },
+  {
+   "startTime": 1015.18,
+   "title": "Unpatched orjson vulnerabilities",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch35.jpg",
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+  },
+  {
+   "startTime": 1040.38,
+   "title": "Windows exploited; Cyber Command breached",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch36.jpg",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  {
+   "startTime": 1052.0,
+   "title": "Pretraining data and misalignment",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch37.jpg",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  },
+  {
+   "startTime": 1073.96,
+   "title": "DeepSeek IPO; Dario is Person of the Year",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch38.jpg",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+  },
+  {
+   "startTime": 1085.18,
+   "title": "Tech roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch39.jpg",
+   "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+  },
+  {
+   "startTime": 1104.88,
+   "title": "Evangelion UI",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch40.jpg",
+   "url": "https://www.ff.bio/ui/evangelion"
+  },
+  {
+   "startTime": 1122.5,
+   "title": "A hometown browser game, built by voice",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-11/2026-12-11-ch41.jpg",
+   "url": "https://www.reddit.com/r/vibecoding/comments/1yhh6et/i_built_a_144_km²_browser_game_of_my_hometown/"
+  }
+ ]
+}

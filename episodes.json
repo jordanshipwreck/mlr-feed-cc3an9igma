@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "bytes": 29754912,
+    "duration": 1152.052245,
+    "description": "Morning Limit Reset for Friday, December 11, 2026, covering Thursday, December 10. Claude Duet comes out of research preview and can drive Claude Code. Anthropic's risk report names Model 7 and pushes its next pretraining run to January. Google ships Gemini Transcribe 1 and AlphaFold Kinome, and GPT-6.2 Astra builds its own cryo-EM pipeline. Also: Claude Code 2.1.345, Codex 0.177, Copilot programmatic tool calling, Hermes Agent 1.0.1 and Proof Finder, Dexter-1, Qwen-SVG, the next Olmo, diffusion LMs from Zyphra and Black Forest Labs, Gemini glasses, the chip selloff, GitLab's hidden agent prompt, unpatched orjson, open-weight bills, context-mode and more.\n\nChapters\n00:00 Intro\n00:08 Claude Duet is out of research preview\n01:20 Anthropic risk update: Model 7\n02:26 Claude also shipped\n02:47 Gemini Transcribe 1 and Transcribe Live 1\n03:39 Google app round: Chrome skills and more\n04:15 AlphaFold Kinome\n04:27 GPT-6.2 Astra builds its own cryo-EM pipeline\n04:59 Grok Bot on Apple Watch\n05:11 Claude Code 2.1.345\n05:56 Codex CLI 0.177\n06:12 GitHub Copilot programmatic tool calling\n06:40 Hermes Agent v1.0.1\n07:01 Proof Finder: Lean 4 proofs in Hermes\n07:44 Framework roundup: LangChain 1.6 and more\n07:57 Dexter-1: open computer-use model\n08:24 Qwen-SVG: everything as code\n09:03 Next Olmo: 72.6B MoE, 4.1B active\n09:39 Diffusion LMs: ZAYA1.5 and Flung 8B\n10:08 Unsloth Qwen4 speedups\n10:23 ChatGPT Images merch and Gemini custom styles\n10:48 Black Forest Labs buys mimic robotics\n11:00 Google's Gemini glasses go on sale\n11:10 Nvidia keeps ownership; Nscale pauses\n11:45 Open-weight AI under pressure\n12:20 GitHub Sponsors ate a whole donation\n12:34 Godot 4.8\n12:41 context-mode keeps tool output out of context\n13:18 Zed's GPUI framework\n13:24 LangBot: agents in your chat apps\n13:35 MiniMax Code\n13:57 Rapid-fire repos\n14:30 Reddit roundup\n15:29 AI stock market\n16:16 GitLab's hidden agent prompt\n16:55 Unpatched orjson vulnerabilities\n17:20 Windows exploited; Cyber Command breached\n17:32 Pretraining data and misalignment\n17:53 DeepSeek IPO; Dario is Person of the Year\n18:05 Tech roundup\n18:24 Evangelion UI\n18:42 A hometown browser game, built by voice\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d",
+    "asset": "morning-limit-reset-2026-12-11.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-11.json"
+  },
+  {
     "id": "2026-12-10",
     "date": "2026-12-10",
     "bytes": 15888609,
