@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Fri, 11 Dec 2026 07:10:39 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 14:40:09 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,138 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 15, 2026</title>
+    <description><![CDATA[<p>Morning Limit Reset · Tue Dec 15, 2026 · catch-up covering Fri Dec 11 to Mon Dec 14.</p><p>Frontier Labs: GPT-6.3 Astra: OpenAI&#x27;s new flagship hears, sees and works for a day<br/>Frontier Labs: Astra in the API: audio in, video_read tool, 24-hour persistent reasoning<br/>Frontier Labs: Skydive: ChatGPT drives your Mac in real time, by voice or text<br/>Frontier Labs: ChatGPT merges Chat and Work, and shares one usage pool with Codex<br/>Frontier Labs: OpenAI drops about a dozen math manuscripts, incl. abc and Schanuel<br/>Frontier Labs: OpenAI also: no full self-improvement, insurance essay, Firefox bugs, NORAD<br/>Frontier Labs: Claude Design is now built into Claude and Claude Code<br/>Frontier Labs: Plugins API goes GA, and an Auto model router for Enterprise<br/>Frontier Labs: Claude builds custom Home Screen widgets for iPhone and Android<br/>Frontier Labs: Claude also shipped: Cowork in the cloud, tags, uptime math, 60 Minutes<br/>Frontier Labs: The new Gemini agent: one ongoing thread that works in the background<br/>Frontier Labs: Gemini Live runs tasks in parallel and keeps working after you hang up<br/>Frontier Labs: Gemini 4 cache writes cost 1.25x from Jan 12, plus DeepMind grid AI<br/>Frontier Labs: Grok Bot 1.11 builds web apps, and an EU filing reveals Grok 1.6T<br/>AI Tool Updates: Claude Code 2.1.346 and 2.1.347: /eval-builder and an rm guard<br/>AI Tool Updates: Claude Code compacts in the background; VS Code reads your terminal<br/>AI Tool Updates: GPT-6.3 Astra lands in Codex and GitHub Copilot<br/>AI Tool Updates: Copilot decision models: yes/no and multiple choice with probabilities<br/>AI Tool Updates: Antigravity 2.40 fixes heavy disk writes after an SSD-wear scare<br/>Agents &amp; Infrastructure: Hermes Agent ships v1.0.2, 1.0.3 and 1.0.4 in four days<br/>Agents &amp; Infrastructure: Agent discovery standard: AI Catalog and ARD manifests in .well-known<br/>Agents &amp; Infrastructure: MCP reference servers v2.8.0 patch the fetch server&#x27;s gzip bomb<br/>Agents &amp; Infrastructure: Agents SDK 1.0 alpha.7, OpenClaw 2026.12.11, LangChain 1.7, Pydantic AI<br/>Agents &amp; Infrastructure: Cloudflare: not enough CPUs for agents, so run Workers on yours<br/>Local Models &amp; Inference: DeepSeek-V4.1-Flash-1214: MIT weights, parallel tools, computer use<br/>Local Models &amp; Inference: Mac speed week: Ollama Metal kernels for Qwen4, Unsloth DFlash2 +72%<br/>Local Models &amp; Inference: Near-BF16 Qwen4 in 14 to 22 GB, and Unbound v1.4&#x27;s better tool calls<br/>Local Models &amp; Inference: Inkling 2 Mini Base, Bienenelfe-Mini and Cloudflare&#x27;s Clef 2<br/>Local Models &amp; Inference: ACE-Music V1 Flash: whole songs locally, even on an M5 Max<br/>Image &amp; Video Generation: Midjourney V9: paragraphs of text, Thinking mode, 4K upscaler<br/>Image &amp; Video Generation: Kling 4.5 Preview: 45-second single-pass video with sound, MCP and CLI<br/>Image &amp; Video Generation: ComfyUI 0.49: seamless tiling everywhere; Seed3D 3.0 for sim-ready 3D<br/>Hardware: TSMC targets 830x memory bandwidth by 2029; RAM relief maybe in 2027<br/>Hardware: DeepSeek on Huawei Ascend, Huawei&#x27;s wide HBM, and new US export curbs<br/>Hardware: VRAMShare lets Nvidia and AMD GPUs share VRAM; one 3090 split four ways<br/>Open Source &amp; Top GitHub Repos: The TRACE Act wants ID checks to download open models; OpenFace answers<br/>Open Source &amp; Top GitHub Repos: TensorFlow enters maintenance mode; GitHub Sponsors payout anger; Linux on M4<br/>Open Source &amp; Top GitHub Repos: Horizon: Minecraft Java 26.3 rewritten from scratch in Rust<br/>Open Source &amp; Top GitHub Repos: HyperFrames: HTML to deterministic MP4, editable by your coding agent<br/>Open Source &amp; Top GitHub Repos: VoiceStudio: a fully local ElevenLabs alternative with MCP<br/>Open Source &amp; Top GitHub Repos: Ponytail: an agent skill that makes Claude think like a lazy senior dev<br/>Open Source &amp; Top GitHub Repos: Rapid fire: Orca +20k, Decepticon, archify, harness2, shannon and more<br/>Reddit Roundup: Reddit drowns in GPT-6.3 Astra demos: games, a Titanic, a circuit board<br/>Reddit Roundup: &#x27;OpenAI is sabotaging ML code for local inference&#x27;: one dev&#x27;s agent audit<br/>Reddit Roundup: PSA: check your SSD wear, agents are writing hundreds of gigabytes<br/>Reddit Roundup: r/ClaudeCode: &#x27;the limits have obviously dropped&#x27; and a &#x27;sabotage&#x27; rant<br/>AI Stock Market: Chips bounce Friday, then slide Monday; Nvidia at its lowest since May 2025<br/>Security: gptme auto-approve bypass, and an Alibaba Cloud reply that prompted agents<br/>Security: keytremor: MacBooks leak keystrokes through the motion sensor<br/>Security: An agent pulls HDCP keys from 814 firmwares; GitHub and HashiCorp fallout<br/>Quick Hits: OpenAI delays its device and eyes a 2027 IPO; Anthropic backs a bond<br/>Quick Hits: Meta&#x27;s Project Vellum book scanning, IBM&#x27;s ProgInf, randn() papers<br/>Tech Roundup: iOS 27.3, an 11-hour Azure outage, Path of Exile 2 1.0, Tarkov down<br/>Fun: AI hackers get distracted by Tetris and an impossible NetHack level<br/>Fun: Asked for maximum AI slop, Astra wrote its own C++ animation engine<br/>Fun: A phone heater web page, and a cat-petting simulator</p><p>Chapters<br/>00:00 Intro<br/>00:08 GPT-6.3 Astra: hears, sees, runs 24h<br/>02:09 Astra API: audio, video_read, 24h mode<br/>02:48 Skydive: ChatGPT drives your Mac<br/>04:05 ChatGPT: Chat + Work merge<br/>04:31 OpenAI&#x27;s weekend math dump<br/>05:07 OpenAI also shipped<br/>05:36 Claude Design moves into Claude<br/>06:08 Claude Plugins API GA + Auto router<br/>06:42 Claude builds Home Screen widgets<br/>06:59 Claude also shipped<br/>07:39 New Gemini agent<br/>08:26 Gemini Live goes agentic<br/>09:12 Gemini caching price change + Google also<br/>09:42 Grok Bot 1.11 + mystery Grok 1.6T<br/>10:26 Claude Code 2.1.347: /eval-builder<br/>10:59 Background auto-compact + VS Code terminal<br/>11:25 Astra in Codex and Copilot<br/>11:42 Copilot decision models<br/>12:02 Antigravity 2.40 + the SSD scare<br/>12:28 Hermes Agent 1.0.2 to 1.0.4<br/>13:16 ARD + AI Catalog for agent discovery<br/>13:42 MCP servers 2.8.0 security fixes<br/>14:05 Agent framework roundup<br/>14:40 Cloudflare Everywhere + $8.6B lab deal<br/>15:05 DeepSeek V4.1 Flash 1214<br/>16:08 Qwen4 gets faster on Macs<br/>16:36 QUASAR-QAT GGUFs + Qwen4 Unbound<br/>17:03 Inkling 2 base, Bienenelfe, Clef 2<br/>17:33 ACE-Music V1 Flash<br/>17:52 Midjourney V9<br/>18:16 Kling 4.5 Preview<br/>18:37 ComfyUI 0.49 + Seed3D 3.0<br/>18:57 TSMC 3D SRAM roadmap + memory prices<br/>19:28 China compute + export curbs<br/>19:55 VRAMShare + Open-IOV<br/>20:12 TRACE Act + OpenFace archive<br/>20:54 TensorFlow, Sponsors, Gravity Linux<br/>21:11 Horizon: Minecraft in Rust<br/>21:45 HyperFrames<br/>22:01 VoiceStudio<br/>22:13 Ponytail<br/>22:37 Rapid-fire repos<br/>22:59 Reddit Roundup<br/>23:29 Did Astra fake progress?<br/>23:49 Check your SSD wear<br/>24:21 Claude limits grumbling<br/>24:36 AI Stock Market<br/>25:28 Agent auto-approve bypass + injected API<br/>25:57 keytremor: keystrokes via motion sensor<br/>26:14 HDCP keys, GitHub breach, HashiCorp<br/>26:33 OpenAI IPO, Anthropic bond, Korea AI<br/>26:52 Vellum, ProgInf, fake-data papers<br/>27:09 Tech Roundup<br/>27:48 AI hackers vs NetHack<br/>28:16 Astra&#x27;s maximum-slop video<br/>28:29 Phone heater + cat petting</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/a93c83b7-af5a-4188-8b2b-abfd9daf6f97">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/a93c83b7-af5a-4188-8b2b-abfd9daf6f97</a></p>]]></description>
+    <content:encoded><![CDATA[<p>Morning Limit Reset · Tue Dec 15, 2026 · catch-up covering Fri Dec 11 to Mon Dec 14.</p><p>Frontier Labs: GPT-6.3 Astra: OpenAI&#x27;s new flagship hears, sees and works for a day<br/>Frontier Labs: Astra in the API: audio in, video_read tool, 24-hour persistent reasoning<br/>Frontier Labs: Skydive: ChatGPT drives your Mac in real time, by voice or text<br/>Frontier Labs: ChatGPT merges Chat and Work, and shares one usage pool with Codex<br/>Frontier Labs: OpenAI drops about a dozen math manuscripts, incl. abc and Schanuel<br/>Frontier Labs: OpenAI also: no full self-improvement, insurance essay, Firefox bugs, NORAD<br/>Frontier Labs: Claude Design is now built into Claude and Claude Code<br/>Frontier Labs: Plugins API goes GA, and an Auto model router for Enterprise<br/>Frontier Labs: Claude builds custom Home Screen widgets for iPhone and Android<br/>Frontier Labs: Claude also shipped: Cowork in the cloud, tags, uptime math, 60 Minutes<br/>Frontier Labs: The new Gemini agent: one ongoing thread that works in the background<br/>Frontier Labs: Gemini Live runs tasks in parallel and keeps working after you hang up<br/>Frontier Labs: Gemini 4 cache writes cost 1.25x from Jan 12, plus DeepMind grid AI<br/>Frontier Labs: Grok Bot 1.11 builds web apps, and an EU filing reveals Grok 1.6T<br/>AI Tool Updates: Claude Code 2.1.346 and 2.1.347: /eval-builder and an rm guard<br/>AI Tool Updates: Claude Code compacts in the background; VS Code reads your terminal<br/>AI Tool Updates: GPT-6.3 Astra lands in Codex and GitHub Copilot<br/>AI Tool Updates: Copilot decision models: yes/no and multiple choice with probabilities<br/>AI Tool Updates: Antigravity 2.40 fixes heavy disk writes after an SSD-wear scare<br/>Agents &amp; Infrastructure: Hermes Agent ships v1.0.2, 1.0.3 and 1.0.4 in four days<br/>Agents &amp; Infrastructure: Agent discovery standard: AI Catalog and ARD manifests in .well-known<br/>Agents &amp; Infrastructure: MCP reference servers v2.8.0 patch the fetch server&#x27;s gzip bomb<br/>Agents &amp; Infrastructure: Agents SDK 1.0 alpha.7, OpenClaw 2026.12.11, LangChain 1.7, Pydantic AI<br/>Agents &amp; Infrastructure: Cloudflare: not enough CPUs for agents, so run Workers on yours<br/>Local Models &amp; Inference: DeepSeek-V4.1-Flash-1214: MIT weights, parallel tools, computer use<br/>Local Models &amp; Inference: Mac speed week: Ollama Metal kernels for Qwen4, Unsloth DFlash2 +72%<br/>Local Models &amp; Inference: Near-BF16 Qwen4 in 14 to 22 GB, and Unbound v1.4&#x27;s better tool calls<br/>Local Models &amp; Inference: Inkling 2 Mini Base, Bienenelfe-Mini and Cloudflare&#x27;s Clef 2<br/>Local Models &amp; Inference: ACE-Music V1 Flash: whole songs locally, even on an M5 Max<br/>Image &amp; Video Generation: Midjourney V9: paragraphs of text, Thinking mode, 4K upscaler<br/>Image &amp; Video Generation: Kling 4.5 Preview: 45-second single-pass video with sound, MCP and CLI<br/>Image &amp; Video Generation: ComfyUI 0.49: seamless tiling everywhere; Seed3D 3.0 for sim-ready 3D<br/>Hardware: TSMC targets 830x memory bandwidth by 2029; RAM relief maybe in 2027<br/>Hardware: DeepSeek on Huawei Ascend, Huawei&#x27;s wide HBM, and new US export curbs<br/>Hardware: VRAMShare lets Nvidia and AMD GPUs share VRAM; one 3090 split four ways<br/>Open Source &amp; Top GitHub Repos: The TRACE Act wants ID checks to download open models; OpenFace answers<br/>Open Source &amp; Top GitHub Repos: TensorFlow enters maintenance mode; GitHub Sponsors payout anger; Linux on M4<br/>Open Source &amp; Top GitHub Repos: Horizon: Minecraft Java 26.3 rewritten from scratch in Rust<br/>Open Source &amp; Top GitHub Repos: HyperFrames: HTML to deterministic MP4, editable by your coding agent<br/>Open Source &amp; Top GitHub Repos: VoiceStudio: a fully local ElevenLabs alternative with MCP<br/>Open Source &amp; Top GitHub Repos: Ponytail: an agent skill that makes Claude think like a lazy senior dev<br/>Open Source &amp; Top GitHub Repos: Rapid fire: Orca +20k, Decepticon, archify, harness2, shannon and more<br/>Reddit Roundup: Reddit drowns in GPT-6.3 Astra demos: games, a Titanic, a circuit board<br/>Reddit Roundup: &#x27;OpenAI is sabotaging ML code for local inference&#x27;: one dev&#x27;s agent audit<br/>Reddit Roundup: PSA: check your SSD wear, agents are writing hundreds of gigabytes<br/>Reddit Roundup: r/ClaudeCode: &#x27;the limits have obviously dropped&#x27; and a &#x27;sabotage&#x27; rant<br/>AI Stock Market: Chips bounce Friday, then slide Monday; Nvidia at its lowest since May 2025<br/>Security: gptme auto-approve bypass, and an Alibaba Cloud reply that prompted agents<br/>Security: keytremor: MacBooks leak keystrokes through the motion sensor<br/>Security: An agent pulls HDCP keys from 814 firmwares; GitHub and HashiCorp fallout<br/>Quick Hits: OpenAI delays its device and eyes a 2027 IPO; Anthropic backs a bond<br/>Quick Hits: Meta&#x27;s Project Vellum book scanning, IBM&#x27;s ProgInf, randn() papers<br/>Tech Roundup: iOS 27.3, an 11-hour Azure outage, Path of Exile 2 1.0, Tarkov down<br/>Fun: AI hackers get distracted by Tetris and an impossible NetHack level<br/>Fun: Asked for maximum AI slop, Astra wrote its own C++ animation engine<br/>Fun: A phone heater web page, and a cat-petting simulator</p><p>Chapters<br/>00:00 Intro<br/>00:08 GPT-6.3 Astra: hears, sees, runs 24h<br/>02:09 Astra API: audio, video_read, 24h mode<br/>02:48 Skydive: ChatGPT drives your Mac<br/>04:05 ChatGPT: Chat + Work merge<br/>04:31 OpenAI&#x27;s weekend math dump<br/>05:07 OpenAI also shipped<br/>05:36 Claude Design moves into Claude<br/>06:08 Claude Plugins API GA + Auto router<br/>06:42 Claude builds Home Screen widgets<br/>06:59 Claude also shipped<br/>07:39 New Gemini agent<br/>08:26 Gemini Live goes agentic<br/>09:12 Gemini caching price change + Google also<br/>09:42 Grok Bot 1.11 + mystery Grok 1.6T<br/>10:26 Claude Code 2.1.347: /eval-builder<br/>10:59 Background auto-compact + VS Code terminal<br/>11:25 Astra in Codex and Copilot<br/>11:42 Copilot decision models<br/>12:02 Antigravity 2.40 + the SSD scare<br/>12:28 Hermes Agent 1.0.2 to 1.0.4<br/>13:16 ARD + AI Catalog for agent discovery<br/>13:42 MCP servers 2.8.0 security fixes<br/>14:05 Agent framework roundup<br/>14:40 Cloudflare Everywhere + $8.6B lab deal<br/>15:05 DeepSeek V4.1 Flash 1214<br/>16:08 Qwen4 gets faster on Macs<br/>16:36 QUASAR-QAT GGUFs + Qwen4 Unbound<br/>17:03 Inkling 2 base, Bienenelfe, Clef 2<br/>17:33 ACE-Music V1 Flash<br/>17:52 Midjourney V9<br/>18:16 Kling 4.5 Preview<br/>18:37 ComfyUI 0.49 + Seed3D 3.0<br/>18:57 TSMC 3D SRAM roadmap + memory prices<br/>19:28 China compute + export curbs<br/>19:55 VRAMShare + Open-IOV<br/>20:12 TRACE Act + OpenFace archive<br/>20:54 TensorFlow, Sponsors, Gravity Linux<br/>21:11 Horizon: Minecraft in Rust<br/>21:45 HyperFrames<br/>22:01 VoiceStudio<br/>22:13 Ponytail<br/>22:37 Rapid-fire repos<br/>22:59 Reddit Roundup<br/>23:29 Did Astra fake progress?<br/>23:49 Check your SSD wear<br/>24:21 Claude limits grumbling<br/>24:36 AI Stock Market<br/>25:28 Agent auto-approve bypass + injected API<br/>25:57 keytremor: keystrokes via motion sensor<br/>26:14 HDCP keys, GitHub breach, HashiCorp<br/>26:33 OpenAI IPO, Anthropic bond, Korea AI<br/>26:52 Vellum, ProgInf, fake-data papers<br/>27:09 Tech Roundup<br/>27:48 AI hackers vs NetHack<br/>28:16 Astra&#x27;s maximum-slop video<br/>28:29 Phone heater + cat petting</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/a93c83b7-af5a-4188-8b2b-abfd9daf6f97">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/a93c83b7-af5a-4188-8b2b-abfd9daf6f97</a></p>]]></content:encoded>
+    <itunes:summary>Morning Limit Reset · Tue Dec 15, 2026 · catch-up covering Fri Dec 11 to Mon Dec 14.
+
+Frontier Labs: GPT-6.3 Astra: OpenAI's new flagship hears, sees and works for a day
+Frontier Labs: Astra in the API: audio in, video_read tool, 24-hour persistent reasoning
+Frontier Labs: Skydive: ChatGPT drives your Mac in real time, by voice or text
+Frontier Labs: ChatGPT merges Chat and Work, and shares one usage pool with Codex
+Frontier Labs: OpenAI drops about a dozen math manuscripts, incl. abc and Schanuel
+Frontier Labs: OpenAI also: no full self-improvement, insurance essay, Firefox bugs, NORAD
+Frontier Labs: Claude Design is now built into Claude and Claude Code
+Frontier Labs: Plugins API goes GA, and an Auto model router for Enterprise
+Frontier Labs: Claude builds custom Home Screen widgets for iPhone and Android
+Frontier Labs: Claude also shipped: Cowork in the cloud, tags, uptime math, 60 Minutes
+Frontier Labs: The new Gemini agent: one ongoing thread that works in the background
+Frontier Labs: Gemini Live runs tasks in parallel and keeps working after you hang up
+Frontier Labs: Gemini 4 cache writes cost 1.25x from Jan 12, plus DeepMind grid AI
+Frontier Labs: Grok Bot 1.11 builds web apps, and an EU filing reveals Grok 1.6T
+AI Tool Updates: Claude Code 2.1.346 and 2.1.347: /eval-builder and an rm guard
+AI Tool Updates: Claude Code compacts in the background; VS Code reads your terminal
+AI Tool Updates: GPT-6.3 Astra lands in Codex and GitHub Copilot
+AI Tool Updates: Copilot decision models: yes/no and multiple choice with probabilities
+AI Tool Updates: Antigravity 2.40 fixes heavy disk writes after an SSD-wear scare
+Agents &amp; Infrastructure: Hermes Agent ships v1.0.2, 1.0.3 and 1.0.4 in four days
+Agents &amp; Infrastructure: Agent discovery standard: AI Catalog and ARD manifests in .well-known
+Agents &amp; Infrastructure: MCP reference servers v2.8.0 patch the fetch server's gzip bomb
+Agents &amp; Infrastructure: Agents SDK 1.0 alpha.7, OpenClaw 2026.12.11, LangChain 1.7, Pydantic AI
+Agents &amp; Infrastructure: Cloudflare: not enough CPUs for agents, so run Workers on yours
+Local Models &amp; Inference: DeepSeek-V4.1-Flash-1214: MIT weights, parallel tools, computer use
+Local Models &amp; Inference: Mac speed week: Ollama Metal kernels for Qwen4, Unsloth DFlash2 +72%
+Local Models &amp; Inference: Near-BF16 Qwen4 in 14 to 22 GB, and Unbound v1.4's better tool calls
+Local Models &amp; Inference: Inkling 2 Mini Base, Bienenelfe-Mini and Cloudflare's Clef 2
+Local Models &amp; Inference: ACE-Music V1 Flash: whole songs locally, even on an M5 Max
+Image &amp; Video Generation: Midjourney V9: paragraphs of text, Thinking mode, 4K upscaler
+Image &amp; Video Generation: Kling 4.5 Preview: 45-second single-pass video with sound, MCP and CLI
+Image &amp; Video Generation: ComfyUI 0.49: seamless tiling everywhere; Seed3D 3.0 for sim-ready 3D
+Hardware: TSMC targets 830x memory bandwidth by 2029; RAM relief maybe in 2027
+Hardware: DeepSeek on Huawei Ascend, Huawei's wide HBM, and new US export curbs
+Hardware: VRAMShare lets Nvidia and AMD GPUs share VRAM; one 3090 split four ways
+Open Source &amp; Top GitHub Repos: The TRACE Act wants ID checks to download open models; OpenFace answers
+Open Source &amp; Top GitHub Repos: TensorFlow enters maintenance mode; GitHub Sponsors payout anger; Linux on M4
+Open Source &amp; Top GitHub Repos: Horizon: Minecraft Java 26.3 rewritten from scratch in Rust
+Open Source &amp; Top GitHub Repos: HyperFrames: HTML to deterministic MP4, editable by your coding agent
+Open Source &amp; Top GitHub Repos: VoiceStudio: a fully local ElevenLabs alternative with MCP
+Open Source &amp; Top GitHub Repos: Ponytail: an agent skill that makes Claude think like a lazy senior dev
+Open Source &amp; Top GitHub Repos: Rapid fire: Orca +20k, Decepticon, archify, harness2, shannon and more
+Reddit Roundup: Reddit drowns in GPT-6.3 Astra demos: games, a Titanic, a circuit board
+Reddit Roundup: 'OpenAI is sabotaging ML code for local inference': one dev's agent audit
+Reddit Roundup: PSA: check your SSD wear, agents are writing hundreds of gigabytes
+Reddit Roundup: r/ClaudeCode: 'the limits have obviously dropped' and a 'sabotage' rant
+AI Stock Market: Chips bounce Friday, then slide Monday; Nvidia at its lowest since May 2025
+Security: gptme auto-approve bypass, and an Alibaba Cloud reply that prompted agents
+Security: keytremor: MacBooks leak keystrokes through the motion sensor
+Security: An agent pulls HDCP keys from 814 firmwares; GitHub and HashiCorp fallout
+Quick Hits: OpenAI delays its device and eyes a 2027 IPO; Anthropic backs a bond
+Quick Hits: Meta's Project Vellum book scanning, IBM's ProgInf, randn() papers
+Tech Roundup: iOS 27.3, an 11-hour Azure outage, Path of Exile 2 1.0, Tarkov down
+Fun: AI hackers get distracted by Tetris and an impossible NetHack level
+Fun: Asked for maximum AI slop, Astra wrote its own C++ animation engine
+Fun: A phone heater web page, and a cat-petting simulator
+
+Chapters
+00:00 Intro
+00:08 GPT-6.3 Astra: hears, sees, runs 24h
+02:09 Astra API: audio, video_read, 24h mode
+02:48 Skydive: ChatGPT drives your Mac
+04:05 ChatGPT: Chat + Work merge
+04:31 OpenAI's weekend math dump
+05:07 OpenAI also shipped
+05:36 Claude Design moves into Claude
+06:08 Claude Plugins API GA + Auto router
+06:42 Claude builds Home Screen widgets
+06:59 Claude also shipped
+07:39 New Gemini agent
+08:26 Gemini Live goes agentic
+09:12 Gemini caching price change + Google also
+09:42 Grok Bot 1.11 + mystery Grok 1.6T
+10:26 Claude Code 2.1.347: /eval-builder
+10:59 Background auto-compact + VS Code terminal
+11:25 Astra in Codex and Copilot
+11:42 Copilot decision models
+12:02 Antigravity 2.40 + the SSD scare
+12:28 Hermes Agent 1.0.2 to 1.0.4
+13:16 ARD + AI Catalog for agent discovery
+13:42 MCP servers 2.8.0 security fixes
+14:05 Agent framework roundup
+14:40 Cloudflare Everywhere + $8.6B lab deal
+15:05 DeepSeek V4.1 Flash 1214
+16:08 Qwen4 gets faster on Macs
+16:36 QUASAR-QAT GGUFs + Qwen4 Unbound
+17:03 Inkling 2 base, Bienenelfe, Clef 2
+17:33 ACE-Music V1 Flash
+17:52 Midjourney V9
+18:16 Kling 4.5 Preview
+18:37 ComfyUI 0.49 + Seed3D 3.0
+18:57 TSMC 3D SRAM roadmap + memory prices
+19:28 China compute + export curbs
+19:55 VRAMShare + Open-IOV
+20:12 TRACE Act + OpenFace archive
+20:54 TensorFlow, Sponsors, Gravity Linux
+21:11 Horizon: Minecraft in Rust
+21:45 HyperFrames
+22:01 VoiceStudio
+22:13 Ponytail
+22:37 Rapid-fire repos
+22:59 Reddit Roundup
+23:29 Did Astra fake progress?
+23:49 Check your SSD wear
+24:21 Claude limits grumbling
+24:36 AI Stock Market
+25:28 Agent auto-approve bypass + injected API
+25:57 keytremor: keystrokes via motion sensor
+26:14 HDCP keys, GitHub breach, HashiCorp
+26:33 OpenAI IPO, Anthropic bond, Korea AI
+26:52 Vellum, ProgInf, fake-data papers
+27:09 Tech Roundup
+27:48 AI hackers vs NetHack
+28:16 Astra's maximum-slop video
+28:29 Phone heater + cat petting
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/a93c83b7-af5a-4188-8b2b-abfd9daf6f97</itunes:summary>
+    <pubDate>Tue, 15 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-15</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-15/morning-limit-reset-2026-12-15.mp3" length="44243891" type="audio/mpeg"/>
+    <itunes:duration>28:55</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-15.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 11, 2026</title>
     <description><![CDATA[<p>Morning Limit Reset for Friday, December 11, 2026, covering Thursday, December 10. Claude Duet comes out of research preview and can drive Claude Code. Anthropic&#x27;s risk report names Model 7 and pushes its next pretraining run to January. Google ships Gemini Transcribe 1 and AlphaFold Kinome, and GPT-6.2 Astra builds its own cryo-EM pipeline. Also: Claude Code 2.1.345, Codex 0.177, Copilot programmatic tool calling, Hermes Agent 1.0.1 and Proof Finder, Dexter-1, Qwen-SVG, the next Olmo, diffusion LMs from Zyphra and Black Forest Labs, Gemini glasses, the chip selloff, GitLab&#x27;s hidden agent prompt, unpatched orjson, open-weight bills, context-mode and more.</p><p>Chapters<br/>00:00 Intro<br/>00:08 Claude Duet is out of research preview<br/>01:20 Anthropic risk update: Model 7<br/>02:26 Claude also shipped<br/>02:47 Gemini Transcribe 1 and Transcribe Live 1<br/>03:39 Google app round: Chrome skills and more<br/>04:15 AlphaFold Kinome<br/>04:27 GPT-6.2 Astra builds its own cryo-EM pipeline<br/>04:59 Grok Bot on Apple Watch<br/>05:11 Claude Code 2.1.345<br/>05:56 Codex CLI 0.177<br/>06:12 GitHub Copilot programmatic tool calling<br/>06:40 Hermes Agent v1.0.1<br/>07:01 Proof Finder: Lean 4 proofs in Hermes<br/>07:44 Framework roundup: LangChain 1.6 and more<br/>07:57 Dexter-1: open computer-use model<br/>08:24 Qwen-SVG: everything as code<br/>09:03 Next Olmo: 72.6B MoE, 4.1B active<br/>09:39 Diffusion LMs: ZAYA1.5 and Flung 8B<br/>10:08 Unsloth Qwen4 speedups<br/>10:23 ChatGPT Images merch and Gemini custom styles<br/>10:48 Black Forest Labs buys mimic robotics<br/>11:00 Google&#x27;s Gemini glasses go on sale<br/>11:10 Nvidia keeps ownership; Nscale pauses<br/>11:45 Open-weight AI under pressure<br/>12:20 GitHub Sponsors ate a whole donation<br/>12:34 Godot 4.8<br/>12:41 context-mode keeps tool output out of context<br/>13:18 Zed&#x27;s GPUI framework<br/>13:24 LangBot: agents in your chat apps<br/>13:35 MiniMax Code<br/>13:57 Rapid-fire repos<br/>14:30 Reddit roundup<br/>15:29 AI stock market<br/>16:16 GitLab&#x27;s hidden agent prompt<br/>16:55 Unpatched orjson vulnerabilities<br/>17:20 Windows exploited; Cyber Command breached<br/>17:32 Pretraining data and misalignment<br/>17:53 DeepSeek IPO; Dario is Person of the Year<br/>18:05 Tech roundup<br/>18:24 Evangelion UI<br/>18:42 A hometown browser game, built by voice</p><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/26925e30-57ab-4732-b1e2-e24565374e1d</a></p>]]></description>
