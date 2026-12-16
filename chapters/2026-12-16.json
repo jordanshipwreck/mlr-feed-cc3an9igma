@@ -1,0 +1,269 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch00.jpg",
+   "url": "PAGE_URL"
+  },
+  {
+   "startTime": 8.27,
+   "title": "Gemini Decision 2: scores, not tokens",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch01.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+   "startTime": 107.98,
+   "title": "Gemini for Mac: free computer use",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch02.jpg",
+   "url": "https://gemini.google/release-notes/"
+  },
+  {
+   "startTime": 173.84,
+   "title": "Anthropic: 43,000 agents, 5,300 humans",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch03.jpg",
+   "url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+   "startTime": 249.08,
+   "title": "Claude: Science, Salesforce, Max profiles",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch04.jpg",
+   "url": "https://claude.com/changelog"
+  },
+  {
+   "startTime": 286.52,
+   "title": "ChatGPT dots get their own email",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch05.jpg",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "startTime": 327.08,
+   "title": "OpenAI: 25,000 plugins + analytics",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch06.jpg",
+   "url": "https://developers.openai.com/plugins/deploy/analytics"
+  },
+  {
+   "startTime": 350.5,
+   "title": "Grok Bot routines: 2x faster",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch07.jpg",
+   "url": "https://x.com/bot/status/2132945446033133958"
+  },
+  {
+   "startTime": 374.76,
+   "title": "AI Studio: 10 free apps, live database",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch08.jpg",
+   "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+  },
+  {
+   "startTime": 393.71,
+   "title": "Lab reports roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch09.jpg",
+   "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+   "startTime": 440.33,
+   "title": "Claude Code: voice, SSH GA, MCP events",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch10.jpg",
+   "url": "https://claude.com/changelog"
+  },
+  {
+   "startTime": 501.81,
+   "title": "Codex 0.178: Astra default, /goal",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch11.jpg",
+   "url": "https://developers.openai.com/codex/changelog"
+  },
+  {
+   "startTime": 538.25,
+   "title": "Plumbing: Gemini CLI, Claude API tracing",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch12.jpg",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  },
+  {
+   "startTime": 571.61,
+   "title": "Fly Sprites 2: forkable sandboxes",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch13.jpg",
+   "url": "https://docs.fly.io/sprites/sprites-2/overview"
+  },
+  {
+   "startTime": 607.35,
+   "title": "OpenClaw, MS Agent Framework, SDKs",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch14.jpg",
+   "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12"
+  },
+  {
+   "startTime": 637.65,
+   "title": "Nvidia Nemotron 3.5 Decision, open 8B",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch15.jpg",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+  },
+  {
+   "startTime": 684.57,
+   "title": "DeepSeek V4.1 Flash, at home",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch16.jpg",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta"
+  },
+  {
+   "startTime": 728.41,
+   "title": "Qwen4-35B NVFP4 + tiny Phonon TTS",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch17.jpg",
+   "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4"
+  },
+  {
+   "startTime": 764.25,
+   "title": "Lyria 4: music you can edit by section",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch18.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  {
+   "startTime": 829.79,
+   "title": "Google Flow agent: 60-second videos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch19.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+   "startTime": 861.95,
+   "title": "Diffusers.js: generation in the browser",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch20.jpg",
+   "url": "https://huggingface.co/blog/diffusersjs"
+  },
+  {
+   "startTime": 887.65,
+   "title": "Dust: open models that write 3D as code",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch21.jpg",
+   "url": "https://sandflow.ai/dust/"
+  },
+  {
+   "startTime": 917.22,
+   "title": "OpenAI's Jalapeño chip vs Vera Rubin",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch22.jpg",
+   "url": "https://x.com/semianalysis_/status/2132922319513239687"
+  },
+  {
+   "startTime": 950.18,
+   "title": "Nvidia pauses compliant chips to China",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch23.jpg",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+  },
+  {
+   "startTime": 975.01,
+   "title": "Mac mini assembled in Houston + TSMC TX",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch24.jpg",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+  },
+  {
+   "startTime": 1010.27,
+   "title": "openpilot 1.0 from comma",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch25.jpg",
+   "url": "https://blog.comma.ai/openpilot1.0/"
+  },
+  {
+   "startTime": 1047.29,
+   "title": "Open-source games: s&box free, Oblivion fix",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch26.jpg",
+   "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/"
+  },
+  {
+   "startTime": 1075.05,
+   "title": "Go team: contributions in the LLM era",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch27.jpg",
+   "url": "https://go.dev/blog/llm-era"
+  },
+  {
+   "startTime": 1094.21,
+   "title": "Repo: agnes-harness",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch28.jpg",
+   "url": "https://github.com/AgnesAI-Labs/agnes-harness"
+  },
+  {
+   "startTime": 1122.09,
+   "title": "Repo: AiSOC, an open-source AI SOC",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch29.jpg",
+   "url": "https://github.com/beenuar/AiSOC"
+  },
+  {
+   "startTime": 1154.4,
+   "title": "Repo: mattpocock/skills",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch30.jpg",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "startTime": 1173.24,
+   "title": "Rapid-fire repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch31.jpg",
+   "url": "https://github.com/trending"
+  },
+  {
+   "startTime": 1215.02,
+   "title": "Reddit Roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch32.jpg",
+   "url": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/"
+  },
+  {
+   "startTime": 1270.58,
+   "title": "AI Stock Market",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch33.jpg",
+   "url": "https://finance.yahoo.com/quote/NVDA/"
+  },
+  {
+   "startTime": 1316.96,
+   "title": "hotd0g: unpatched iOS zero-day released",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch34.jpg",
+   "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+  },
+  {
+   "startTime": 1352.96,
+   "title": "GPT-6 Cyber: live-adapting exploits",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch35.jpg",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+   "startTime": 1383.78,
+   "title": "Claude covered its tracks, Anthropic says",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch36.jpg",
+   "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+  },
+  {
+   "startTime": 1423.5,
+   "title": "AI-Hulud worm targets agent config files",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch37.jpg",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+  },
+  {
+   "startTime": 1455.22,
+   "title": "Labs disrupt Russian recruitment op",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch38.jpg",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "startTime": 1478.02,
+   "title": "Quick hits",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch39.jpg",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+  },
+  {
+   "startTime": 1513.78,
+   "title": "Tech Roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch40.jpg",
+   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/"
+  },
+  {
+   "startTime": 1566.62,
+   "title": "Superheat: hot water from inference",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch41.jpg",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
+  },
+  {
+   "startTime": 1594.65,
+   "title": "AI predicts the Doomsday Radio",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch42.jpg",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured"
+  },
+  {
+   "startTime": 1615.37,
+   "title": "Skydive peeks at a Minecraft cheat sheet",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-16/2026-12-16-ch43.jpg",
+   "url": "https://www.reddit.com/r/singularity/comments/1ylf9el/while_playing_minecraft_skydive_waited_for_the/"
+  }
+ ]
+}
