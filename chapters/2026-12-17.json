@@ -1,0 +1,123 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7f2c7f43-105d-49ef-a088-c8ce22482684"
+  },
+  {
+   "startTime": 27.93,
+   "title": "Gemini Titanium: Google's cyber model",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch01.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "startTime": 106.77,
+   "title": "Gemini Live Duplex 1: talks while you talk",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch02.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "startTime": 186.4,
+   "title": "Sign in with Claude, plus a Rust SDK",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch03.jpg",
+   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+  },
+  {
+   "startTime": 258.98,
+   "title": "Claude in Outlook, Google's app drops, Codex approvals",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch04.jpg"
+  },
+  {
+   "startTime": 310.84,
+   "title": "Grok Build: cloud agents on Windows",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch05.jpg",
+   "url": "https://grok.com/news/grok-build-enterprise-updates"
+  },
+  {
+   "startTime": 363.42,
+   "title": "Copilot in Xcode, Cline local, Claude Code playbook",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch06.jpg"
+  },
+  {
+   "startTime": 396.0,
+   "title": "Hermes Agent lands on your phone",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch07.jpg",
+   "url": "https://hermesagent.com/mobile"
+  },
+  {
+   "startTime": 468.71,
+   "title": "Agents meet hardware: MHS, GCPU, frameworks",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch08.jpg"
+  },
+  {
+   "startTime": 505.87,
+   "title": "Local: llama.cpp 1.2, a 1.6T relay, tokenizers",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch09.jpg"
+  },
+  {
+   "startTime": 564.77,
+   "title": "Muse Video 2, π1 robots, memory fabs",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch10.jpg"
+  },
+  {
+   "startTime": 592.75,
+   "title": "SAFE AI Act alarms open-weight builders",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch11.jpg",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+  },
+  {
+   "startTime": 664.57,
+   "title": "Repos: Opensky, rusty-teams, Passenger, basalt",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch12.jpg"
+  },
+  {
+   "startTime": 716.55,
+   "title": "Rapid-fire repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch13.jpg"
+  },
+  {
+   "startTime": 734.95,
+   "title": "Reddit: cars, rooms and phantom keyboards",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch14.jpg",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit/"
+  },
+  {
+   "startTime": 764.31,
+   "title": "AI Stock Market",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch15.jpg",
+   "url": "https://www.cnbc.com/quotes/NVDA"
+  },
+  {
+   "startTime": 794.53,
+   "title": "Security: Dirty Wrap and friends",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch16.jpg",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214"
+  },
+  {
+   "startTime": 840.83,
+   "title": "Quick hits: state suits, AI auditors",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch17.jpg"
+  },
+  {
+   "startTime": 867.33,
+   "title": "Tech Roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch18.jpg",
+   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+  },
+  {
+   "startTime": 893.69,
+   "title": "Devices & Apps: Echo Show 16, Muse glasses, UniFi",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch19.jpg",
+   "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
+  },
+  {
+   "startTime": 913.67,
+   "title": "Doom runs on a light switch",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-17/2026-12-17-ch20.jpg",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter"
+  }
+ ]
+}

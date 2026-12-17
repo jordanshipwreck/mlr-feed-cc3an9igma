@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "bytes": 22727550,
+    "duration": 961.358367,
+    "description": "Thu Dec 17 · covers Wed Dec 16.\n\nSlides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7f2c7f43-105d-49ef-a088-c8ce22482684\n\nTime breakdown\n00:27 Gemini Titanium: Google's cyber model\n  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\n01:46 Gemini Live Duplex 1: talks while you talk\n  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n03:06 Sign in with Claude, plus a Rust SDK\n  https://claude.com/resources/articles/connect-plugins-with-claude-account\n04:18 Claude in Outlook, Google's app drops, Codex approvals\n05:10 Grok Build: cloud agents on Windows\n  https://grok.com/news/grok-build-enterprise-updates\n06:03 Copilot in Xcode, Cline local, Claude Code playbook\n06:36 Hermes Agent lands on your phone\n  https://hermesagent.com/mobile\n07:48 Agents meet hardware: MHS, GCPU, frameworks\n08:25 Local: llama.cpp 1.2, a 1.6T relay, tokenizers\n09:24 Muse Video 2, π1 robots, memory fabs\n09:52 SAFE AI Act alarms open-weight builders\n  https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf\n11:04 Repos: Opensky, rusty-teams, Passenger, basalt\n11:56 Rapid-fire repos\n12:14 Reddit: cars, rooms and phantom keyboards\n  https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit/\n12:44 AI Stock Market\n  https://www.cnbc.com/quotes/NVDA\n13:14 Security: Dirty Wrap and friends\n  https://seclists.org/oss-sec/2026/q4/1214\n14:00 Quick hits: state suits, AI auditors\n14:27 Tech Roundup\n  https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/\n14:53 Devices & Apps: Echo Show 16, Muse glasses, UniFi\n  https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/\n15:13 Doom runs on a light switch\n  https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7f2c7f43-105d-49ef-a088-c8ce22482684",
+    "asset": "morning-limit-reset-2026-12-17.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-17.json"
+  },
+  {
     "id": "2026-12-16",
     "date": "2026-12-16",
     "bytes": 40074307,
