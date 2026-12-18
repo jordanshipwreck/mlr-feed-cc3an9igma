@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Thu, 17 Dec 2026 07:04:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 06:46:41 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,88 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 18, 2026</title>
+    <description>Fri Dec 18 · covers Thu Dec 17.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab
+
+Time breakdown
+00:38 Mistral 5 Nano &amp; Flash ('NemoChonks')
+  https://mistral.ai/news/mistral-5/
+02:25 Claude Conjectures + $100M Biology Grants
+  https://www.anthropic.com/conjectures
+03:36 Claude Quick Write &amp; Live Translation
+  https://claude.com/resources/articles/talk-instead-of-type
+04:41 Anthropic, Google &amp; OpenAI Platform Drops
+  https://claude.com/changelog/claude-sheets-is-generally-available
+05:48 OpenCode v2.6.0: Goodbye Electron
+  https://opencode.ai/changelog/v2.6.0
+07:15 Perplexity for Engineering
+  https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+08:28 Claude Code, Codex CLI &amp; Grok Build Android
+  https://code.claude.com/docs/en/changelog
+09:16 Gemma 4 on Apple Neural Engine &amp; RTX
+  https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
+11:07 Lutnick: Chip Tracking &amp; Kill-Switch Rule
+  https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/
+12:02 Decepticon, divemakeup &amp; Trending Repos
+  https://github.com/BitterSecurity/Decepticon
+13:36 AI Chips Rip Ahead of Micron Earnings
+  https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/
+14:32 1Password 1Leak, Keycloak &amp; GPT-6.3 Astra
+  https://www.terra.security/blog/1leak-1password-autofill-leak
+15:51 Block, Bill C-22, Search &amp; AMD Drivers
+  https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/
+16:28 Relic-Y2K &amp; 3D Scenes on an 8-Bit NES
+  https://www.gr.inc/releases/relic
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab</description>
+    <content:encoded><![CDATA[<p>Fri Dec 18 · covers Thu Dec 17.</p><p>Slides and full details for every story (specs, benchmarks, links): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab</a></p><p><strong>Time breakdown</strong></p><ul><li>00:38 <a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano &amp; Flash ('NemoChonks')</a></li><li>02:25 <a href="https://www.anthropic.com/conjectures">Claude Conjectures + $100M Biology Grants</a></li><li>03:36 <a href="https://claude.com/resources/articles/talk-instead-of-type">Claude Quick Write &amp; Live Translation</a></li><li>04:41 <a href="https://claude.com/changelog/claude-sheets-is-generally-available">Anthropic, Google &amp; OpenAI Platform Drops</a></li><li>05:48 <a href="https://opencode.ai/changelog/v2.6.0">OpenCode v2.6.0: Goodbye Electron</a></li><li>07:15 <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Perplexity for Engineering</a></li><li>08:28 <a href="https://code.claude.com/docs/en/changelog">Claude Code, Codex CLI &amp; Grok Build Android</a></li><li>09:16 <a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Gemma 4 on Apple Neural Engine &amp; RTX</a></li><li>11:07 <a href="https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/">Lutnick: Chip Tracking &amp; Kill-Switch Rule</a></li><li>12:02 <a href="https://github.com/BitterSecurity/Decepticon">Decepticon, divemakeup &amp; Trending Repos</a></li><li>13:36 <a href="https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/">AI Chips Rip Ahead of Micron Earnings</a></li><li>14:32 <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">1Password 1Leak, Keycloak &amp; GPT-6.3 Astra</a></li><li>15:51 <a href="https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/">Block, Bill C-22, Search &amp; AMD Drivers</a></li><li>16:28 <a href="https://www.gr.inc/releases/relic">Relic-Y2K &amp; 3D Scenes on an 8-Bit NES</a></li></ul><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab</a></p>]]></content:encoded>
+    <itunes:summary>Fri Dec 18 · covers Thu Dec 17.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab
+
+Time breakdown
+00:38 Mistral 5 Nano &amp; Flash ('NemoChonks')
+  https://mistral.ai/news/mistral-5/
+02:25 Claude Conjectures + $100M Biology Grants
+  https://www.anthropic.com/conjectures
+03:36 Claude Quick Write &amp; Live Translation
+  https://claude.com/resources/articles/talk-instead-of-type
+04:41 Anthropic, Google &amp; OpenAI Platform Drops
+  https://claude.com/changelog/claude-sheets-is-generally-available
+05:48 OpenCode v2.6.0: Goodbye Electron
+  https://opencode.ai/changelog/v2.6.0
+07:15 Perplexity for Engineering
+  https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
+08:28 Claude Code, Codex CLI &amp; Grok Build Android
+  https://code.claude.com/docs/en/changelog
+09:16 Gemma 4 on Apple Neural Engine &amp; RTX
+  https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
+11:07 Lutnick: Chip Tracking &amp; Kill-Switch Rule
+  https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/
+12:02 Decepticon, divemakeup &amp; Trending Repos
+  https://github.com/BitterSecurity/Decepticon
+13:36 AI Chips Rip Ahead of Micron Earnings
+  https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/
+14:32 1Password 1Leak, Keycloak &amp; GPT-6.3 Astra
+  https://www.terra.security/blog/1leak-1password-autofill-leak
+15:51 Block, Bill C-22, Search &amp; AMD Drivers
+  https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/
+16:28 Relic-Y2K &amp; 3D Scenes on an 8-Bit NES
+  https://www.gr.inc/releases/relic
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab</itunes:summary>
+    <pubDate>Fri, 18 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-18</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/morning-limit-reset-2026-12-18.mp3" length="24036329" type="audio/mpeg"/>
+    <itunes:duration>17:49</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-18.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 17, 2026</title>
     <description>Thu Dec 17 · covers Wed Dec 16.

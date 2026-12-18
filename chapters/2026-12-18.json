@@ -1,0 +1,95 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab"
+  },
+  {
+   "startTime": 38.97,
+   "title": "Mistral 5 Nano & Flash ('NemoChonks')",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch01.jpg",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "startTime": 145.83,
+   "title": "Claude Conjectures + $100M Biology Grants",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch02.jpg",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "startTime": 216.53,
+   "title": "Claude Quick Write & Live Translation",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch03.jpg",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
+  {
+   "startTime": 281.49,
+   "title": "Anthropic, Google & OpenAI Platform Drops",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch04.jpg",
+   "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+  },
+  {
+   "startTime": 348.67,
+   "title": "OpenCode v2.6.0: Goodbye Electron",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch05.jpg",
+   "url": "https://opencode.ai/changelog/v2.6.0"
+  },
+  {
+   "startTime": 435.44,
+   "title": "Perplexity for Engineering",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch06.jpg",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+  },
+  {
+   "startTime": 508.73,
+   "title": "Claude Code, Codex CLI & Grok Build Android",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch07.jpg",
+   "url": "https://code.claude.com/docs/en/changelog"
+  },
+  {
+   "startTime": 556.41,
+   "title": "Gemma 4 on Apple Neural Engine & RTX",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch08.jpg",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+  },
+  {
+   "startTime": 667.27,
+   "title": "Lutnick: Chip Tracking & Kill-Switch Rule",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch09.jpg",
+   "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+  },
+  {
+   "startTime": 722.05,
+   "title": "Decepticon, divemakeup & Trending Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch10.jpg",
+   "url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
+   "startTime": 816.29,
+   "title": "AI Chips Rip Ahead of Micron Earnings",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch11.jpg",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+  },
+  {
+   "startTime": 872.83,
+   "title": "1Password 1Leak, Keycloak & GPT-6.3 Astra",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch12.jpg",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+  },
+  {
+   "startTime": 951.13,
+   "title": "Block, Bill C-22, Search & AMD Drivers",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch13.jpg",
+   "url": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/"
+  },
+  {
+   "startTime": 988.17,
+   "title": "Relic-Y2K & 3D Scenes on an 8-Bit NES",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-18/2026-12-18-ch14.jpg",
+   "url": "https://www.gr.inc/releases/relic"
+  }
+ ]
+}

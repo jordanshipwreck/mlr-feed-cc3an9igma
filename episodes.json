@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-18",
+    "date": "2026-12-18",
+    "bytes": 24036329,
+    "duration": 1069.400816,
+    "description": "Fri Dec 18 · covers Thu Dec 17.\n\nSlides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab\n\nTime breakdown\n00:38 Mistral 5 Nano & Flash ('NemoChonks')\n  https://mistral.ai/news/mistral-5/\n02:25 Claude Conjectures + $100M Biology Grants\n  https://www.anthropic.com/conjectures\n03:36 Claude Quick Write & Live Translation\n  https://claude.com/resources/articles/talk-instead-of-type\n04:41 Anthropic, Google & OpenAI Platform Drops\n  https://claude.com/changelog/claude-sheets-is-generally-available\n05:48 OpenCode v2.6.0: Goodbye Electron\n  https://opencode.ai/changelog/v2.6.0\n07:15 Perplexity for Engineering\n  https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering\n08:28 Claude Code, Codex CLI & Grok Build Android\n  https://code.claude.com/docs/en/changelog\n09:16 Gemma 4 on Apple Neural Engine & RTX\n  https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\n11:07 Lutnick: Chip Tracking & Kill-Switch Rule\n  https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/\n12:02 Decepticon, divemakeup & Trending Repos\n  https://github.com/BitterSecurity/Decepticon\n13:36 AI Chips Rip Ahead of Micron Earnings\n  https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/\n14:32 1Password 1Leak, Keycloak & GPT-6.3 Astra\n  https://www.terra.security/blog/1leak-1password-autofill-leak\n15:51 Block, Bill C-22, Search & AMD Drivers\n  https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/\n16:28 Relic-Y2K & 3D Scenes on an 8-Bit NES\n  https://www.gr.inc/releases/relic\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/224b169c-e593-46b1-b0f2-b32ca416f2ab",
+    "asset": "morning-limit-reset-2026-12-18.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-18.json"
+  },
+  {
     "id": "2026-12-17",
     "date": "2026-12-17",
     "bytes": 22727550,
