@@ -1,0 +1,125 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/0df82944-30c2-47cd-81a2-a4346e8bde91"
+  },
+  {
+   "startTime": 31.12,
+   "title": "Gemini Helium GA & Antigravity Swarms",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch01.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "startTime": 114.38,
+   "title": "Anthropic Safeguards & Dev Backlash",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch02.jpg",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "startTime": 215.4,
+   "title": "OpenAI GPT-Live-1.2 & Skydive Windows",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch03.jpg",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "startTime": 289.0,
+   "title": "OpenAI Halts EIM1 Over Agent Wedding",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch04.jpg",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
+  {
+   "startTime": 367.62,
+   "title": "Frontier Drops: FlashProve, MCP & Grok Bot",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch05.jpg",
+   "url": "https://claude.com/changelog"
+  },
+  {
+   "startTime": 448.24,
+   "title": "Mac & Coding Tools: Grok Build & Raycast",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch06.jpg",
+   "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/"
+  },
+  {
+   "startTime": 516.04,
+   "title": "Agent Frameworks: A2A, Mastra & Hermes",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch07.jpg",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0"
+  },
+  {
+   "startTime": 560.94,
+   "title": "Local 30B Kings: Muse Glimmer & Cascade-3",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch08.jpg",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+  },
+  {
+   "startTime": 666.6,
+   "title": "Apple Silicon & Local Stack: MLX 0.33",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch09.jpg",
+   "url": "https://github.com/ml-explore/mlx/releases/tag/v0.33.0"
+  },
+  {
+   "startTime": 716.36,
+   "title": "Video Gen: PixVerse V7 & Seedance 2.6",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch10.jpg",
+   "url": "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"
+  },
+  {
+   "startTime": 763.16,
+   "title": "Hardware: AMD 763B Ryzen & Nvidia Rentals",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch11.jpg",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
+  },
+  {
+   "startTime": 820.58,
+   "title": "Open Source & Top GitHub Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch12.jpg",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "startTime": 896.0,
+   "title": "Six More Surging Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch13.jpg",
+   "url": "https://github.com/V3sr/chonk.cpp"
+  },
+  {
+   "startTime": 946.88,
+   "title": "Reddit Roundup: EIM1 & Token Taxes",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch14.jpg",
+   "url": "https://www.reddit.com/r/OpenAI/comments/1yptozb/openai_asked_a_team_of_ai_agents_to_optimize_a/"
+  },
+  {
+   "startTime": 986.72,
+   "title": "AI Stock Market: Fri Dec 18 Close",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch15.jpg",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+  },
+  {
+   "startTime": 1040.06,
+   "title": "Security: Patch LiteLLM Proxy Today",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch16.jpg",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
+  {
+   "startTime": 1082.14,
+   "title": "Tech, Papers & Gaming Roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch17.jpg",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+  },
+  {
+   "startTime": 1170.68,
+   "title": "Devices & Apps: Dots, Snap Specs & PH",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch18.jpg",
+   "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/"
+  },
+  {
+   "startTime": 1216.28,
+   "title": "Fun Closer: Claudnt, Canvas & ESP-DECT",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-21/2026-12-21-ch19.jpg",
+   "url": "https://www.daniellitt.com/research-preview/"
+  }
+ ]
+}
