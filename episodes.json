@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-22",
+    "date": "2026-12-22",
+    "bytes": 23794408,
+    "duration": 1047.954286,
+    "description": "Tue Dec 22 · covers Mon Dec 21.\n\nSlides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/42850ee5-2b2a-4f48-a48e-d88b7f804da0\n\nTime breakdown\n00:44 Claude Opus 5.6, Sonnet 5.6 & Refusal Revolt\n  https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n02:58 OpenAI Voyager, GPT-Ada & GPT-6.2 Cyber\n  https://openai.com/index/voyager/\n04:47 Big-Four Catchup: Speed Limits, Fast Mode & Grok\n  https://www.anthropic.com/news/piloting-a-speed-limit\n06:13 Google Antigravity Lands on Android and iOS\n  https://antigravity.google/blog/antigravity-mobile/\n07:13 Pi Roam Multiplayer Agentic OS & CommonTraces\n  https://pi.dev/roam\n08:30 Mistral Voxtral 3.1 & Kimi K3.2 Flash\n  https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family\n10:28 Seedance 2.6 API & AMD Ryzen AI Max+ Mini-PCs\n  https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/\n11:59 Trending Repos: Garak, Techo5, 3FS & Rune\n  https://github.com/NVIDIA/garak\n13:33 Security: 8,000+ Malicious Skills on skills.sh\n  https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\n14:42 AI Stock Market: Mon Dec 21 Close\n  https://finance.yahoo.com/quote/%5ESOX/history/\n15:41 Tech, Devices & Apps: macOS 27.3.1 & Product Hunt\n  https://www.producthunt.com/leaderboard/daily/2026/12/21\n16:35 Fun: Racing Letters & Robot-Arm Dots and Boxes\n  https://x.com/claudeai/status/2135145195868155910\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/42850ee5-2b2a-4f48-a48e-d88b7f804da0",
+    "asset": "morning-limit-reset-2026-12-22.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-22.json"
+  },
+  {
     "id": "2026-12-21",
     "date": "2026-12-21",
     "bytes": 29110453,

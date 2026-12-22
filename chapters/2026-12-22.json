@@ -1,0 +1,83 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/42850ee5-2b2a-4f48-a48e-d88b7f804da0"
+  },
+  {
+   "startTime": 44.64,
+   "title": "Claude Opus 5.6, Sonnet 5.6 & Refusal Revolt",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch01.jpg",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "startTime": 178.14,
+   "title": "OpenAI Voyager, GPT-Ada & GPT-6.2 Cyber",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch02.jpg",
+   "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "startTime": 287.16,
+   "title": "Big-Four Catchup: Speed Limits, Fast Mode & Grok",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch03.jpg",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "startTime": 373.94,
+   "title": "Google Antigravity Lands on Android and iOS",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch04.jpg",
+   "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  {
+   "startTime": 433.94,
+   "title": "Pi Roam Multiplayer Agentic OS & CommonTraces",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch05.jpg",
+   "url": "https://pi.dev/roam"
+  },
+  {
+   "startTime": 510.88,
+   "title": "Mistral Voxtral 3.1 & Kimi K3.2 Flash",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch06.jpg",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+  },
+  {
+   "startTime": 628.06,
+   "title": "Seedance 2.6 API & AMD Ryzen AI Max+ Mini-PCs",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch07.jpg",
+   "url": "https://technode.com/2026/12/21/bytedance-opens-seedance-2-6-api-to-developers-drops-low-resolution-draft-mode/"
+  },
+  {
+   "startTime": 719.96,
+   "title": "Trending Repos: Garak, Techo5, 3FS & Rune",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch08.jpg",
+   "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+   "startTime": 813.46,
+   "title": "Security: 8,000+ Malicious Skills on skills.sh",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch09.jpg",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  {
+   "startTime": 882.58,
+   "title": "AI Stock Market: Mon Dec 21 Close",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch10.jpg",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+  },
+  {
+   "startTime": 941.76,
+   "title": "Tech, Devices & Apps: macOS 27.3.1 & Product Hunt",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch11.jpg",
+   "url": "https://www.producthunt.com/leaderboard/daily/2026/12/21"
+  },
+  {
+   "startTime": 995.36,
+   "title": "Fun: Racing Letters & Robot-Arm Dots and Boxes",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-22/2026-12-22-ch12.jpg",
+   "url": "https://x.com/claudeai/status/2135145195868155910"
+  }
+ ]
+}
