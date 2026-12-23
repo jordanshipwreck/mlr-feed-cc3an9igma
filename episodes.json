@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-23",
+    "date": "2026-12-23",
+    "bytes": 24432099,
+    "duration": 1066.893061,
+    "description": "Wed Dec 23 · covers Tue Dec 22.\n\nSlides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687\n\nTime breakdown\n00:32 Mistral Discovery & Sub-$1 IMO Gold\n  https://mistral.ai/news/mistral-discovery/\n02:01 Claude 3D Builds, Saved Logins & Projects\n  https://claude.com/changelog/design-3d-parts-in-claude\n03:48 Agent Self-Censorship vs. Tool-Boundary Defense\n  https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/\n05:32 SGLang v1.0.1 & xAI's Looped Grok Architecture\n  https://news.lavx.hu/article/sglang-1-0-1-ships-2256-prs-pytorch-2-15-on-cuda-13-4-and-new-model-recipes\n07:38 Aurora Silicon: Native Linux on M1–M6 Macs\n  https://aurorasilicon.org/\n08:52 OpenAI Finance, DeepMind Helium & Anthropic OSS\n  https://openai.com/index/chatgpt-financial-services-updates/\n10:15 Coding Tools & Self-Improving Agent Loops\n  https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/\n11:33 Intel Crescent Island, Exynos 2700 & Zen 6\n  https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators\n12:29 Top Trending Repos: NOCA, OpenHack & Sculta\n  https://github.com/NVIDIA/NOCA\n13:30 Seven More Surging GitHub Repos\n  https://github.com/sickn33/agentic-awesome-skills\n14:13 Security: Forgejo Hack & Cloudflare AI Policy\n  https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/\n14:52 AI Stock Market: Tue Dec 22 Close\n  https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/\n15:54 Starship Double Catch, Zelda & Pocket E-Ink\n  https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/\n16:59 Fun: Holograms on Blank DVDs & Pico 2 Games\n  https://remadebyai.com/news/new-this-week-2026-12-22/\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687",
+    "asset": "morning-limit-reset-2026-12-23.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-23.json"
+  },
+  {
     "id": "2026-12-22",
     "date": "2026-12-22",
     "bytes": 23794408,

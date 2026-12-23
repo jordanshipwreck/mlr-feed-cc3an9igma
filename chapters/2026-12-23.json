@@ -1,0 +1,95 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687"
+  },
+  {
+   "startTime": 32.64,
+   "title": "Mistral Discovery & Sub-$1 IMO Gold",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch01.jpg",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+   "startTime": 121.26,
+   "title": "Claude 3D Builds, Saved Logins & Projects",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch02.jpg",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+  },
+  {
+   "startTime": 228.76,
+   "title": "Agent Self-Censorship vs. Tool-Boundary Defense",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch03.jpg",
+   "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/"
+  },
+  {
+   "startTime": 332.98,
+   "title": "SGLang v1.0.1 & xAI's Looped Grok Architecture",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch04.jpg",
+   "url": "https://news.lavx.hu/article/sglang-1-0-1-ships-2256-prs-pytorch-2-15-on-cuda-13-4-and-new-model-recipes"
+  },
+  {
+   "startTime": 458.48,
+   "title": "Aurora Silicon: Native Linux on M1–M6 Macs",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch05.jpg",
+   "url": "https://aurorasilicon.org/"
+  },
+  {
+   "startTime": 532.14,
+   "title": "OpenAI Finance, DeepMind Helium & Anthropic OSS",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch06.jpg",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+  },
+  {
+   "startTime": 615.8,
+   "title": "Coding Tools & Self-Improving Agent Loops",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch07.jpg",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+  },
+  {
+   "startTime": 693.24,
+   "title": "Intel Crescent Island, Exynos 2700 & Zen 6",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch08.jpg",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+  },
+  {
+   "startTime": 749.42,
+   "title": "Top Trending Repos: NOCA, OpenHack & Sculta",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch09.jpg",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "startTime": 810.58,
+   "title": "Seven More Surging GitHub Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch10.jpg",
+   "url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+   "startTime": 853.04,
+   "title": "Security: Forgejo Hack & Cloudflare AI Policy",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch11.jpg",
+   "url": "https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/"
+  },
+  {
+   "startTime": 892.32,
+   "title": "AI Stock Market: Tue Dec 22 Close",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch12.jpg",
+   "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+  },
+  {
+   "startTime": 954.38,
+   "title": "Starship Double Catch, Zelda & Pocket E-Ink",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch13.jpg",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+  },
+  {
+   "startTime": 1019.58,
+   "title": "Fun: Holograms on Blank DVDs & Pico 2 Games",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/2026-12-23-ch14.jpg",
+   "url": "https://remadebyai.com/news/new-this-week-2026-12-22/"
+  }
+ ]
+}

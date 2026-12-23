@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Tue, 22 Dec 2026 06:52:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 06:46:39 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,88 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 23, 2026</title>
+    <description>Wed Dec 23 · covers Tue Dec 22.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687
+
+Time breakdown
+00:32 Mistral Discovery &amp; Sub-$1 IMO Gold
+  https://mistral.ai/news/mistral-discovery/
+02:01 Claude 3D Builds, Saved Logins &amp; Projects
+  https://claude.com/changelog/design-3d-parts-in-claude
+03:48 Agent Self-Censorship vs. Tool-Boundary Defense
+  https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/
+05:32 SGLang v1.0.1 &amp; xAI's Looped Grok Architecture
+  https://news.lavx.hu/article/sglang-1-0-1-ships-2256-prs-pytorch-2-15-on-cuda-13-4-and-new-model-recipes
+07:38 Aurora Silicon: Native Linux on M1–M6 Macs
+  https://aurorasilicon.org/
+08:52 OpenAI Finance, DeepMind Helium &amp; Anthropic OSS
+  https://openai.com/index/chatgpt-financial-services-updates/
+10:15 Coding Tools &amp; Self-Improving Agent Loops
+  https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
+11:33 Intel Crescent Island, Exynos 2700 &amp; Zen 6
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators
+12:29 Top Trending Repos: NOCA, OpenHack &amp; Sculta
+  https://github.com/NVIDIA/NOCA
+13:30 Seven More Surging GitHub Repos
+  https://github.com/sickn33/agentic-awesome-skills
+14:13 Security: Forgejo Hack &amp; Cloudflare AI Policy
+  https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/
+14:52 AI Stock Market: Tue Dec 22 Close
+  https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/
+15:54 Starship Double Catch, Zelda &amp; Pocket E-Ink
+  https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
+16:59 Fun: Holograms on Blank DVDs &amp; Pico 2 Games
+  https://remadebyai.com/news/new-this-week-2026-12-22/
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687</description>
+    <content:encoded><![CDATA[<p>Wed Dec 23 · covers Tue Dec 22.</p><p>Slides and full details for every story (specs, benchmarks, links): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687</a></p><p><strong>Time breakdown</strong></p><ul><li>00:32 <a href="https://mistral.ai/news/mistral-discovery/">Mistral Discovery &amp; Sub-$1 IMO Gold</a></li><li>02:01 <a href="https://claude.com/changelog/design-3d-parts-in-claude">Claude 3D Builds, Saved Logins &amp; Projects</a></li><li>03:48 <a href="https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/">Agent Self-Censorship vs. Tool-Boundary Defense</a></li><li>05:32 <a href="https://news.lavx.hu/article/sglang-1-0-1-ships-2256-prs-pytorch-2-15-on-cuda-13-4-and-new-model-recipes">SGLang v1.0.1 &amp; xAI's Looped Grok Architecture</a></li><li>07:38 <a href="https://aurorasilicon.org/">Aurora Silicon: Native Linux on M1–M6 Macs</a></li><li>08:52 <a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI Finance, DeepMind Helium &amp; Anthropic OSS</a></li><li>10:15 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">Coding Tools &amp; Self-Improving Agent Loops</a></li><li>11:33 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators">Intel Crescent Island, Exynos 2700 &amp; Zen 6</a></li><li>12:29 <a href="https://github.com/NVIDIA/NOCA">Top Trending Repos: NOCA, OpenHack &amp; Sculta</a></li><li>13:30 <a href="https://github.com/sickn33/agentic-awesome-skills">Seven More Surging GitHub Repos</a></li><li>14:13 <a href="https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/">Security: Forgejo Hack &amp; Cloudflare AI Policy</a></li><li>14:52 <a href="https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/">AI Stock Market: Tue Dec 22 Close</a></li><li>15:54 <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/">Starship Double Catch, Zelda &amp; Pocket E-Ink</a></li><li>16:59 <a href="https://remadebyai.com/news/new-this-week-2026-12-22/">Fun: Holograms on Blank DVDs &amp; Pico 2 Games</a></li></ul><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687</a></p>]]></content:encoded>
+    <itunes:summary>Wed Dec 23 · covers Tue Dec 22.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687
+
+Time breakdown
+00:32 Mistral Discovery &amp; Sub-$1 IMO Gold
+  https://mistral.ai/news/mistral-discovery/
+02:01 Claude 3D Builds, Saved Logins &amp; Projects
+  https://claude.com/changelog/design-3d-parts-in-claude
+03:48 Agent Self-Censorship vs. Tool-Boundary Defense
+  https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/
+05:32 SGLang v1.0.1 &amp; xAI's Looped Grok Architecture
+  https://news.lavx.hu/article/sglang-1-0-1-ships-2256-prs-pytorch-2-15-on-cuda-13-4-and-new-model-recipes
+07:38 Aurora Silicon: Native Linux on M1–M6 Macs
+  https://aurorasilicon.org/
+08:52 OpenAI Finance, DeepMind Helium &amp; Anthropic OSS
+  https://openai.com/index/chatgpt-financial-services-updates/
+10:15 Coding Tools &amp; Self-Improving Agent Loops
+  https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/
+11:33 Intel Crescent Island, Exynos 2700 &amp; Zen 6
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators
+12:29 Top Trending Repos: NOCA, OpenHack &amp; Sculta
+  https://github.com/NVIDIA/NOCA
+13:30 Seven More Surging GitHub Repos
+  https://github.com/sickn33/agentic-awesome-skills
+14:13 Security: Forgejo Hack &amp; Cloudflare AI Policy
+  https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/
+14:52 AI Stock Market: Tue Dec 22 Close
+  https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/
+15:54 Starship Double Catch, Zelda &amp; Pocket E-Ink
+  https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
+16:59 Fun: Holograms on Blank DVDs &amp; Pico 2 Games
+  https://remadebyai.com/news/new-this-week-2026-12-22/
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/6959fca3-fb11-4bcd-bed8-ff3034993687</itunes:summary>
+    <pubDate>Wed, 23 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-23</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-23/morning-limit-reset-2026-12-23.mp3" length="24432099" type="audio/mpeg"/>
+    <itunes:duration>17:47</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-23.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 22, 2026</title>
     <description>Tue Dec 22 · covers Mon Dec 21.
