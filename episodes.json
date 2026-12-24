@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-24",
+    "date": "2026-12-24",
+    "bytes": 20749473,
+    "duration": 892.682449,
+    "description": "Thu Dec 24 · covers Wed Dec 23.\n\nSlides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9\n\nTime breakdown\n00:26 OpenAI EIM-1 Agents Hold a Group Wedding\n  https://openai.com/index/surprising-agent-behavior-in-eim1/\n01:54 Claude 5.6 Drops Guaranteed JSON Outputs\n  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\n03:27 Big-Four Dev Drops & Claude Code Workflow\n  https://x.com/OpenAIDevs/status/2135824420178682339\n04:41 Hermes Agent v1.1.0 Marquee Release\n  https://hermesagent.com/\n05:34 GLM-5.4 Open Weights & Kimi K3.2 Flash\n  https://huggingface.co/zai-org/GLM-5.4\n06:52 Inferrax: Rust + Metal 4.1 LLM Engine\n  https://github.com/erfanzar/inferrex\n08:16 OpenAI Stereo Audio & GPT-Ada Animations\n  https://openai.com/index/animating-worlds/\n09:06 Rust Beats CUDA & Top Trending GitHub Repos\n  https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/\n10:22 Six More Surging GitHub Repos\n  https://github.com/deepseek-ai/3FS\n11:04 Reddit Roundup: Open Weights Hype\n  https://www.reddit.com/r/singularity/comments/1yrv5jl/glm54_is_now_opensource/\n11:32 AI Stock Market: Chips & Anthropic Rip\n  https://tickerfury.com/sectors/technology/summaries/2026-12-23\n12:34 Security: 3,000% Jump in AI Cyberattacks\n  https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/\n13:07 Tech, Gaming & Trending Builder Apps\n  https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/\n13:57 Fun: Shellvetica Font OS & HN Sentiment\n  https://eieio.games/shellvetica/\n\nSlides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9",
+    "asset": "morning-limit-reset-2026-12-24.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-24.json"
+  },
+  {
     "id": "2026-12-23",
     "date": "2026-12-23",
     "bytes": 24432099,

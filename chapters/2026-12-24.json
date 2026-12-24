@@ -1,0 +1,95 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch00.jpg",
+   "url": "https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9"
+  },
+  {
+   "startTime": 26.4,
+   "title": "OpenAI EIM-1 Agents Hold a Group Wedding",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch01.jpg",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+   "startTime": 114.46,
+   "title": "Claude 5.6 Drops Guaranteed JSON Outputs",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch02.jpg",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+  },
+  {
+   "startTime": 207.4,
+   "title": "Big-Four Dev Drops & Claude Code Workflow",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch03.jpg",
+   "url": "https://x.com/OpenAIDevs/status/2135824420178682339"
+  },
+  {
+   "startTime": 281.64,
+   "title": "Hermes Agent v1.1.0 Marquee Release",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch04.jpg",
+   "url": "https://hermesagent.com/"
+  },
+  {
+   "startTime": 334.18,
+   "title": "GLM-5.4 Open Weights & Kimi K3.2 Flash",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch05.jpg",
+   "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  {
+   "startTime": 412.58,
+   "title": "Inferrax: Rust + Metal 4.1 LLM Engine",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch06.jpg",
+   "url": "https://github.com/erfanzar/inferrex"
+  },
+  {
+   "startTime": 496.52,
+   "title": "OpenAI Stereo Audio & GPT-Ada Animations",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch07.jpg",
+   "url": "https://openai.com/index/animating-worlds/"
+  },
+  {
+   "startTime": 546.7,
+   "title": "Rust Beats CUDA & Top Trending GitHub Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch08.jpg",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+  },
+  {
+   "startTime": 622.94,
+   "title": "Six More Surging GitHub Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch09.jpg",
+   "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+   "startTime": 664.2,
+   "title": "Reddit Roundup: Open Weights Hype",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch10.jpg",
+   "url": "https://www.reddit.com/r/singularity/comments/1yrv5jl/glm54_is_now_opensource/"
+  },
+  {
+   "startTime": 692.6,
+   "title": "AI Stock Market: Chips & Anthropic Rip",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch11.jpg",
+   "url": "https://tickerfury.com/sectors/technology/summaries/2026-12-23"
+  },
+  {
+   "startTime": 754.12,
+   "title": "Security: 3,000% Jump in AI Cyberattacks",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch12.jpg",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+   "startTime": 787.7,
+   "title": "Tech, Gaming & Trending Builder Apps",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch13.jpg",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+  },
+  {
+   "startTime": 837.7,
+   "title": "Fun: Shellvetica Font OS & HN Sentiment",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/2026-12-24-ch14.jpg",
+   "url": "https://eieio.games/shellvetica/"
+  }
+ ]
+}

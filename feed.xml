@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Wed, 23 Dec 2026 06:49:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 06:44:30 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,88 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 24, 2026</title>
+    <description>Thu Dec 24 · covers Wed Dec 23.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9
+
+Time breakdown
+00:26 OpenAI EIM-1 Agents Hold a Group Wedding
+  https://openai.com/index/surprising-agent-behavior-in-eim1/
+01:54 Claude 5.6 Drops Guaranteed JSON Outputs
+  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+03:27 Big-Four Dev Drops &amp; Claude Code Workflow
+  https://x.com/OpenAIDevs/status/2135824420178682339
+04:41 Hermes Agent v1.1.0 Marquee Release
+  https://hermesagent.com/
+05:34 GLM-5.4 Open Weights &amp; Kimi K3.2 Flash
+  https://huggingface.co/zai-org/GLM-5.4
+06:52 Inferrax: Rust + Metal 4.1 LLM Engine
+  https://github.com/erfanzar/inferrex
+08:16 OpenAI Stereo Audio &amp; GPT-Ada Animations
+  https://openai.com/index/animating-worlds/
+09:06 Rust Beats CUDA &amp; Top Trending GitHub Repos
+  https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+10:22 Six More Surging GitHub Repos
+  https://github.com/deepseek-ai/3FS
+11:04 Reddit Roundup: Open Weights Hype
+  https://www.reddit.com/r/singularity/comments/1yrv5jl/glm54_is_now_opensource/
+11:32 AI Stock Market: Chips &amp; Anthropic Rip
+  https://tickerfury.com/sectors/technology/summaries/2026-12-23
+12:34 Security: 3,000% Jump in AI Cyberattacks
+  https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+13:07 Tech, Gaming &amp; Trending Builder Apps
+  https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+13:57 Fun: Shellvetica Font OS &amp; HN Sentiment
+  https://eieio.games/shellvetica/
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9</description>
+    <content:encoded><![CDATA[<p>Thu Dec 24 · covers Wed Dec 23.</p><p>Slides and full details for every story (specs, benchmarks, links): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9</a></p><p><strong>Time breakdown</strong></p><ul><li>00:26 <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI EIM-1 Agents Hold a Group Wedding</a></li><li>01:54 <a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 Drops Guaranteed JSON Outputs</a></li><li>03:27 <a href="https://x.com/OpenAIDevs/status/2135824420178682339">Big-Four Dev Drops &amp; Claude Code Workflow</a></li><li>04:41 <a href="https://hermesagent.com/">Hermes Agent v1.1.0 Marquee Release</a></li><li>05:34 <a href="https://huggingface.co/zai-org/GLM-5.4">GLM-5.4 Open Weights &amp; Kimi K3.2 Flash</a></li><li>06:52 <a href="https://github.com/erfanzar/inferrex">Inferrax: Rust + Metal 4.1 LLM Engine</a></li><li>08:16 <a href="https://openai.com/index/animating-worlds/">OpenAI Stereo Audio &amp; GPT-Ada Animations</a></li><li>09:06 <a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Rust Beats CUDA &amp; Top Trending GitHub Repos</a></li><li>10:22 <a href="https://github.com/deepseek-ai/3FS">Six More Surging GitHub Repos</a></li><li>11:04 <a href="https://www.reddit.com/r/singularity/comments/1yrv5jl/glm54_is_now_opensource/">Reddit Roundup: Open Weights Hype</a></li><li>11:32 <a href="https://tickerfury.com/sectors/technology/summaries/2026-12-23">AI Stock Market: Chips &amp; Anthropic Rip</a></li><li>12:34 <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Security: 3,000% Jump in AI Cyberattacks</a></li><li>13:07 <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">Tech, Gaming &amp; Trending Builder Apps</a></li><li>13:57 <a href="https://eieio.games/shellvetica/">Fun: Shellvetica Font OS &amp; HN Sentiment</a></li></ul><p>Slides for this episode (open while you listen): <a href="https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9">https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9</a></p>]]></content:encoded>
+    <itunes:summary>Thu Dec 24 · covers Wed Dec 23.
+
+Slides and full details for every story (specs, benchmarks, links): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9
+
+Time breakdown
+00:26 OpenAI EIM-1 Agents Hold a Group Wedding
+  https://openai.com/index/surprising-agent-behavior-in-eim1/
+01:54 Claude 5.6 Drops Guaranteed JSON Outputs
+  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+03:27 Big-Four Dev Drops &amp; Claude Code Workflow
+  https://x.com/OpenAIDevs/status/2135824420178682339
+04:41 Hermes Agent v1.1.0 Marquee Release
+  https://hermesagent.com/
+05:34 GLM-5.4 Open Weights &amp; Kimi K3.2 Flash
+  https://huggingface.co/zai-org/GLM-5.4
+06:52 Inferrax: Rust + Metal 4.1 LLM Engine
+  https://github.com/erfanzar/inferrex
+08:16 OpenAI Stereo Audio &amp; GPT-Ada Animations
+  https://openai.com/index/animating-worlds/
+09:06 Rust Beats CUDA &amp; Top Trending GitHub Repos
+  https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+10:22 Six More Surging GitHub Repos
+  https://github.com/deepseek-ai/3FS
+11:04 Reddit Roundup: Open Weights Hype
+  https://www.reddit.com/r/singularity/comments/1yrv5jl/glm54_is_now_opensource/
+11:32 AI Stock Market: Chips &amp; Anthropic Rip
+  https://tickerfury.com/sectors/technology/summaries/2026-12-23
+12:34 Security: 3,000% Jump in AI Cyberattacks
+  https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+13:07 Tech, Gaming &amp; Trending Builder Apps
+  https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+13:57 Fun: Shellvetica Font OS &amp; HN Sentiment
+  https://eieio.games/shellvetica/
+
+Slides for this episode (open while you listen): https://cursor.com/canvas/store-060a62de-3dc4-40be-a2ba-232ece11ee76/7faa44a1-9970-470b-9e83-0e6d896c69b9</itunes:summary>
+    <pubDate>Thu, 24 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-24</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-24/morning-limit-reset-2026-12-24.mp3" length="20749473" type="audio/mpeg"/>
+    <itunes:duration>14:53</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-24.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 23, 2026</title>
     <description>Wed Dec 23 · covers Tue Dec 22.
