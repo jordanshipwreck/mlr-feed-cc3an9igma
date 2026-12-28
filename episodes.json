@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "bytes": 24521687,
+    "duration": 1052.839184,
+    "description": "Mon Dec 28 · covers Thu Dec 24 to Sun Dec 27.\n\nTime breakdown\n00:21 Opus 5.6 Silent-Edit Holiday Meltdown\n  https://x.com/i/status/2136311263143874671\n02:02 Claude Desktop Anti-Abuse Test Uproar\n  https://x.com/i/status/2137276318526148657\n02:46 Big-Four Holiday Drops: Antigravity & Codex\n  https://x.com/i/status/2136144985380864079\n03:40 3DGameAgentBench & Inference Cooperative\n  https://newstodayworld.org/breaking-news/2026/12/27/3dgameagentbench-coding-agents-changing-requirements/\n04:32 Neutrino-2: 26.4B Reasoning in 4.8 GB\n  https://www.fermionresearch.com/research/neutrino-2/\n06:06 vLLM v0.36.0, Ollama & llama.cpp Releases\n  https://tsnmedia.org/vllm-v0-36-0-holiday-release/\n07:08 Holiday AI Video & 3D Tooling Drop\n  https://sloptvnews.com/ai-video-tools-holiday-window-picks/\n08:07 128-Core Arm Hackintosh & Asahi Linux 7.4\n  https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\n09:43 Freenet 1.0 Decentralized Web Launch\n  https://freenet.org/about/news/freenet-1-0/\n10:33 Top Surging GitHub Repos\n  https://github.com/Panniantong/Agent-Reach\n11:36 Six More Surging Repos\n  https://github.com/opendatalab/MinerU\n12:39 Holiday Reddit Roundup\n  https://www.reddit.com/r/ClaudeAI/comments/1yucyky/claude_weekly_roundup_dec_2026_opus_56_launch/\n13:25 AI Stock Market: Christmas Eve Close\n  https://portfolio-terminal.com/markets/stock-market-close/december-24-2026\n14:28 Holiday Security: ARTEX, Mistral & Anacron\n  https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/\n15:39 Devices, Apps & Engineering Quick Hits\n  https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\n16:40 Fun: 1984 Berlin Wall in 3D & Wikimile\n  https://mackgrenfell.com/berlin-wall",
+    "asset": "morning-limit-reset-2026-12-28.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-28.json"
+  },
+  {
     "id": "2026-12-24",
     "date": "2026-12-24",
     "bytes": 20749473,

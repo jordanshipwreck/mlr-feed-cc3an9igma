@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 06:44:30 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:39:57 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,88 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 28, 2026</title>
+    <description>Mon Dec 28 · covers Thu Dec 24 to Sun Dec 27.
+
+Time breakdown
+00:21 Opus 5.6 Silent-Edit Holiday Meltdown
+  https://x.com/i/status/2136311263143874671
+02:02 Claude Desktop Anti-Abuse Test Uproar
+  https://x.com/i/status/2137276318526148657
+02:46 Big-Four Holiday Drops: Antigravity &amp; Codex
+  https://x.com/i/status/2136144985380864079
+03:40 3DGameAgentBench &amp; Inference Cooperative
+  https://newstodayworld.org/breaking-news/2026/12/27/3dgameagentbench-coding-agents-changing-requirements/
+04:32 Neutrino-2: 26.4B Reasoning in 4.8 GB
+  https://www.fermionresearch.com/research/neutrino-2/
+06:06 vLLM v0.36.0, Ollama &amp; llama.cpp Releases
+  https://tsnmedia.org/vllm-v0-36-0-holiday-release/
+07:08 Holiday AI Video &amp; 3D Tooling Drop
+  https://sloptvnews.com/ai-video-tools-holiday-window-picks/
+08:07 128-Core Arm Hackintosh &amp; Asahi Linux 7.4
+  https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+09:43 Freenet 1.0 Decentralized Web Launch
+  https://freenet.org/about/news/freenet-1-0/
+10:33 Top Surging GitHub Repos
+  https://github.com/Panniantong/Agent-Reach
+11:36 Six More Surging Repos
+  https://github.com/opendatalab/MinerU
+12:39 Holiday Reddit Roundup
+  https://www.reddit.com/r/ClaudeAI/comments/1yucyky/claude_weekly_roundup_dec_2026_opus_56_launch/
+13:25 AI Stock Market: Christmas Eve Close
+  https://portfolio-terminal.com/markets/stock-market-close/december-24-2026
+14:28 Holiday Security: ARTEX, Mistral &amp; Anacron
+  https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+15:39 Devices, Apps &amp; Engineering Quick Hits
+  https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+16:40 Fun: 1984 Berlin Wall in 3D &amp; Wikimile
+  https://mackgrenfell.com/berlin-wall</description>
+    <content:encoded><![CDATA[<p>Mon Dec 28 · covers Thu Dec 24 to Sun Dec 27.</p><p><strong>Time breakdown</strong></p><ul><li>00:21 <a href="https://x.com/i/status/2136311263143874671">Opus 5.6 Silent-Edit Holiday Meltdown</a></li><li>02:02 <a href="https://x.com/i/status/2137276318526148657">Claude Desktop Anti-Abuse Test Uproar</a></li><li>02:46 <a href="https://x.com/i/status/2136144985380864079">Big-Four Holiday Drops: Antigravity &amp; Codex</a></li><li>03:40 <a href="https://newstodayworld.org/breaking-news/2026/12/27/3dgameagentbench-coding-agents-changing-requirements/">3DGameAgentBench &amp; Inference Cooperative</a></li><li>04:32 <a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: 26.4B Reasoning in 4.8 GB</a></li><li>06:06 <a href="https://tsnmedia.org/vllm-v0-36-0-holiday-release/">vLLM v0.36.0, Ollama &amp; llama.cpp Releases</a></li><li>07:08 <a href="https://sloptvnews.com/ai-video-tools-holiday-window-picks/">Holiday AI Video &amp; 3D Tooling Drop</a></li><li>08:07 <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">128-Core Arm Hackintosh &amp; Asahi Linux 7.4</a></li><li>09:43 <a href="https://freenet.org/about/news/freenet-1-0/">Freenet 1.0 Decentralized Web Launch</a></li><li>10:33 <a href="https://github.com/Panniantong/Agent-Reach">Top Surging GitHub Repos</a></li><li>11:36 <a href="https://github.com/opendatalab/MinerU">Six More Surging Repos</a></li><li>12:39 <a href="https://www.reddit.com/r/ClaudeAI/comments/1yucyky/claude_weekly_roundup_dec_2026_opus_56_launch/">Holiday Reddit Roundup</a></li><li>13:25 <a href="https://portfolio-terminal.com/markets/stock-market-close/december-24-2026">AI Stock Market: Christmas Eve Close</a></li><li>14:28 <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">Holiday Security: ARTEX, Mistral &amp; Anacron</a></li><li>15:39 <a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Devices, Apps &amp; Engineering Quick Hits</a></li><li>16:40 <a href="https://mackgrenfell.com/berlin-wall">Fun: 1984 Berlin Wall in 3D &amp; Wikimile</a></li></ul>]]></content:encoded>
+    <itunes:summary>Mon Dec 28 · covers Thu Dec 24 to Sun Dec 27.
+
+Time breakdown
+00:21 Opus 5.6 Silent-Edit Holiday Meltdown
+  https://x.com/i/status/2136311263143874671
+02:02 Claude Desktop Anti-Abuse Test Uproar
+  https://x.com/i/status/2137276318526148657
+02:46 Big-Four Holiday Drops: Antigravity &amp; Codex
+  https://x.com/i/status/2136144985380864079
+03:40 3DGameAgentBench &amp; Inference Cooperative
+  https://newstodayworld.org/breaking-news/2026/12/27/3dgameagentbench-coding-agents-changing-requirements/
+04:32 Neutrino-2: 26.4B Reasoning in 4.8 GB
+  https://www.fermionresearch.com/research/neutrino-2/
+06:06 vLLM v0.36.0, Ollama &amp; llama.cpp Releases
+  https://tsnmedia.org/vllm-v0-36-0-holiday-release/
+07:08 Holiday AI Video &amp; 3D Tooling Drop
+  https://sloptvnews.com/ai-video-tools-holiday-window-picks/
+08:07 128-Core Arm Hackintosh &amp; Asahi Linux 7.4
+  https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
+09:43 Freenet 1.0 Decentralized Web Launch
+  https://freenet.org/about/news/freenet-1-0/
+10:33 Top Surging GitHub Repos
+  https://github.com/Panniantong/Agent-Reach
+11:36 Six More Surging Repos
+  https://github.com/opendatalab/MinerU
+12:39 Holiday Reddit Roundup
+  https://www.reddit.com/r/ClaudeAI/comments/1yucyky/claude_weekly_roundup_dec_2026_opus_56_launch/
+13:25 AI Stock Market: Christmas Eve Close
+  https://portfolio-terminal.com/markets/stock-market-close/december-24-2026
+14:28 Holiday Security: ARTEX, Mistral &amp; Anacron
+  https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+15:39 Devices, Apps &amp; Engineering Quick Hits
+  https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
+16:40 Fun: 1984 Berlin Wall in 3D &amp; Wikimile
+  https://mackgrenfell.com/berlin-wall</itunes:summary>
+    <pubDate>Mon, 28 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-28</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/morning-limit-reset-2026-12-28.mp3" length="24521687" type="audio/mpeg"/>
+    <itunes:duration>17:33</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-28.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 24, 2026</title>
     <description>Thu Dec 24 · covers Wed Dec 23.

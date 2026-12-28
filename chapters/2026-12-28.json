@@ -1,0 +1,107 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch00.jpg",
+   "url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/feed.xml"
+  },
+  {
+   "startTime": 21.84,
+   "title": "Opus 5.6 Silent-Edit Holiday Meltdown",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch01.jpg",
+   "url": "https://x.com/i/status/2136311263143874671"
+  },
+  {
+   "startTime": 122.62,
+   "title": "Claude Desktop Anti-Abuse Test Uproar",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch02.jpg",
+   "url": "https://x.com/i/status/2137276318526148657"
+  },
+  {
+   "startTime": 166.38,
+   "title": "Big-Four Holiday Drops: Antigravity & Codex",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch03.jpg",
+   "url": "https://x.com/i/status/2136144985380864079"
+  },
+  {
+   "startTime": 220.68,
+   "title": "3DGameAgentBench & Inference Cooperative",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch04.jpg",
+   "url": "https://newstodayworld.org/breaking-news/2026/12/27/3dgameagentbench-coding-agents-changing-requirements/"
+  },
+  {
+   "startTime": 272.44,
+   "title": "Neutrino-2: 26.4B Reasoning in 4.8 GB",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch05.jpg",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/"
+  },
+  {
+   "startTime": 366.3,
+   "title": "vLLM v0.36.0, Ollama & llama.cpp Releases",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch06.jpg",
+   "url": "https://tsnmedia.org/vllm-v0-36-0-holiday-release/"
+  },
+  {
+   "startTime": 428.74,
+   "title": "Holiday AI Video & 3D Tooling Drop",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch07.jpg",
+   "url": "https://sloptvnews.com/ai-video-tools-holiday-window-picks/"
+  },
+  {
+   "startTime": 487.6,
+   "title": "128-Core Arm Hackintosh & Asahi Linux 7.4",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch08.jpg",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+  },
+  {
+   "startTime": 583.74,
+   "title": "Freenet 1.0 Decentralized Web Launch",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch09.jpg",
+   "url": "https://freenet.org/about/news/freenet-1-0/"
+  },
+  {
+   "startTime": 633.06,
+   "title": "Top Surging GitHub Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch10.jpg",
+   "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+   "startTime": 696.04,
+   "title": "Six More Surging Repos",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch11.jpg",
+   "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+   "startTime": 759.72,
+   "title": "Holiday Reddit Roundup",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch12.jpg",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yucyky/claude_weekly_roundup_dec_2026_opus_56_launch/"
+  },
+  {
+   "startTime": 805.54,
+   "title": "AI Stock Market: Christmas Eve Close",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch13.jpg",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+  },
+  {
+   "startTime": 868.98,
+   "title": "Holiday Security: ARTEX, Mistral & Anacron",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch14.jpg",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+  },
+  {
+   "startTime": 939.76,
+   "title": "Devices, Apps & Engineering Quick Hits",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch15.jpg",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+  },
+  {
+   "startTime": 1000.08,
+   "title": "Fun: 1984 Berlin Wall in 3D & Wikimile",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-28/2026-12-28-ch16.jpg",
+   "url": "https://mackgrenfell.com/berlin-wall"
+  }
+ ]
+}
