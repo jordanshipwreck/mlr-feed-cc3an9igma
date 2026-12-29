@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Mon, 28 Dec 2026 06:39:57 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 06:24:02 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Opus and Astra, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,92 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 29, 2026</title>
+    <description>Tue Dec 29 · covers Mon Dec 28.
+
+Slides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG
+
+Time breakdown
+00:28 Anthropic Explains the Hidden Desktop Check
+  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+02:12 Codex Builds iPhone Apps in the Cloud
+  https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/
+03:22 Grok 4.8, Claude Desktop &amp; Google Updates
+  https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/
+04:25 Vague Prompts Trip Up Coding Agents
+  https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/
+05:48 FastAPI Speaks MCP, Plus Agent Updates
+  https://fastapi.tiangolo.com/tutorial/mcp/
+06:49 Unsloth's New Quants Overthink Less
+  https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs
+08:20 Hinton Wants Open Weights Banned
+  https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
+09:45 Claymation by Agent &amp; Songs Split Into Stems
+  https://github.com/fournarin/claymation
+10:53 New AI Memory, a Chinese GPU &amp; Faster Linux
+  https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump
+11:44 Repos: Decepticon, Argus, Cinetic &amp; Echo Rescue
+  https://github.com/Ray-lea/Argus
+12:46 Stocks Slip, Chips Bounce Back
+  https://portfolio-terminal.com/markets/stock-market-close/december-28-2026
+13:19 Ansible Galaxy Was Breached
+  https://lava.security/blog/ansible-galaxy-compromise
+14:35 OpenSSH 10.7 &amp; Passport Keys Gone Wrong
+  https://www.openssh.org/releasenotes.html
+15:24 Chip Rules, WhatsApp, Switch 2 &amp; a Slider Phone
+  https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+16:23 Fun: The Worm Everyone Got Wrong
+  https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+
+Slides for this episode (open while you listen): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG</description>
+    <content:encoded><![CDATA[<p>Tue Dec 29 · covers Mon Dec 28.</p><p>Slides and full details for every story (specs, benchmarks, links): <a href="https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG">https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG</a></p><p><strong>Time breakdown</strong></p><ul><li>00:28 <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic Explains the Hidden Desktop Check</a></li><li>02:12 <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">Codex Builds iPhone Apps in the Cloud</a></li><li>03:22 <a href="https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/">Grok 4.8, Claude Desktop &amp; Google Updates</a></li><li>04:25 <a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">Vague Prompts Trip Up Coding Agents</a></li><li>05:48 <a href="https://fastapi.tiangolo.com/tutorial/mcp/">FastAPI Speaks MCP, Plus Agent Updates</a></li><li>06:49 <a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs">Unsloth's New Quants Overthink Less</a></li><li>08:20 <a href="https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban">Hinton Wants Open Weights Banned</a></li><li>09:45 <a href="https://github.com/fournarin/claymation">Claymation by Agent &amp; Songs Split Into Stems</a></li><li>10:53 <a href="https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump">New AI Memory, a Chinese GPU &amp; Faster Linux</a></li><li>11:44 <a href="https://github.com/Ray-lea/Argus">Repos: Decepticon, Argus, Cinetic &amp; Echo Rescue</a></li><li>12:46 <a href="https://portfolio-terminal.com/markets/stock-market-close/december-28-2026">Stocks Slip, Chips Bounce Back</a></li><li>13:19 <a href="https://lava.security/blog/ansible-galaxy-compromise">Ansible Galaxy Was Breached</a></li><li>14:35 <a href="https://www.openssh.org/releasenotes.html">OpenSSH 10.7 &amp; Passport Keys Gone Wrong</a></li><li>15:24 <a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">Chip Rules, WhatsApp, Switch 2 &amp; a Slider Phone</a></li><li>16:23 <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">Fun: The Worm Everyone Got Wrong</a></li></ul><p>Slides for this episode (open while you listen): <a href="https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG">https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG</a></p>]]></content:encoded>
+    <itunes:summary>Tue Dec 29 · covers Mon Dec 28.
+
+Slides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG
+
+Time breakdown
+00:28 Anthropic Explains the Hidden Desktop Check
+  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+02:12 Codex Builds iPhone Apps in the Cloud
+  https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/
+03:22 Grok 4.8, Claude Desktop &amp; Google Updates
+  https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/
+04:25 Vague Prompts Trip Up Coding Agents
+  https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/
+05:48 FastAPI Speaks MCP, Plus Agent Updates
+  https://fastapi.tiangolo.com/tutorial/mcp/
+06:49 Unsloth's New Quants Overthink Less
+  https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs
+08:20 Hinton Wants Open Weights Banned
+  https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
+09:45 Claymation by Agent &amp; Songs Split Into Stems
+  https://github.com/fournarin/claymation
+10:53 New AI Memory, a Chinese GPU &amp; Faster Linux
+  https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump
+11:44 Repos: Decepticon, Argus, Cinetic &amp; Echo Rescue
+  https://github.com/Ray-lea/Argus
+12:46 Stocks Slip, Chips Bounce Back
+  https://portfolio-terminal.com/markets/stock-market-close/december-28-2026
+13:19 Ansible Galaxy Was Breached
+  https://lava.security/blog/ansible-galaxy-compromise
+14:35 OpenSSH 10.7 &amp; Passport Keys Gone Wrong
+  https://www.openssh.org/releasenotes.html
+15:24 Chip Rules, WhatsApp, Switch 2 &amp; a Slider Phone
+  https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+16:23 Fun: The Worm Everyone Got Wrong
+  https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+
+Slides for this episode (open while you listen): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG</itunes:summary>
+    <pubDate>Tue, 29 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-29</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/morning-limit-reset-2026-12-29.mp3" length="24835949" type="audio/mpeg"/>
+    <itunes:duration>17:46</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-29.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 28, 2026</title>
     <description>Mon Dec 28 · covers Thu Dec 24 to Sun Dec 27.

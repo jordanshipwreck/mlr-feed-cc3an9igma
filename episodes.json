@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-29",
+    "date": "2026-12-29",
+    "bytes": 24835949,
+    "duration": 1065.51,
+    "description": "Tue Dec 29 · covers Mon Dec 28.\n\nSlides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG\n\nTime breakdown\n00:28 Anthropic Explains the Hidden Desktop Check\n  https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n02:12 Codex Builds iPhone Apps in the Cloud\n  https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/\n03:22 Grok 4.8, Claude Desktop & Google Updates\n  https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/\n04:25 Vague Prompts Trip Up Coding Agents\n  https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/\n05:48 FastAPI Speaks MCP, Plus Agent Updates\n  https://fastapi.tiangolo.com/tutorial/mcp/\n06:49 Unsloth's New Quants Overthink Less\n  https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs\n08:20 Hinton Wants Open Weights Banned\n  https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\n09:45 Claymation by Agent & Songs Split Into Stems\n  https://github.com/fournarin/claymation\n10:53 New AI Memory, a Chinese GPU & Faster Linux\n  https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump\n11:44 Repos: Decepticon, Argus, Cinetic & Echo Rescue\n  https://github.com/Ray-lea/Argus\n12:46 Stocks Slip, Chips Bounce Back\n  https://portfolio-terminal.com/markets/stock-market-close/december-28-2026\n13:19 Ansible Galaxy Was Breached\n  https://lava.security/blog/ansible-galaxy-compromise\n14:35 OpenSSH 10.7 & Passport Keys Gone Wrong\n  https://www.openssh.org/releasenotes.html\n15:24 Chip Rules, WhatsApp, Switch 2 & a Slider Phone\n  https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n16:23 Fun: The Worm Everyone Got Wrong\n  https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm\n\nSlides for this episode (open while you listen): https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG",
+    "asset": "morning-limit-reset-2026-12-29.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-29.json"
+  },
+  {
     "id": "2026-12-28",
     "date": "2026-12-28",
     "bytes": 24521687,

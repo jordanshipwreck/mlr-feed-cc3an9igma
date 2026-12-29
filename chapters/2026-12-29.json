@@ -1,0 +1,101 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch00.jpg",
+   "url": "https://claude.ai/artifact/5Q4wFtJWYfM1M6emiEYmWG"
+  },
+  {
+   "startTime": 28.56,
+   "title": "Anthropic Explains the Hidden Desktop Check",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch01.jpg",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "startTime": 132.58,
+   "title": "Codex Builds iPhone Apps in the Cloud",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch02.jpg",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+  },
+  {
+   "startTime": 202.94,
+   "title": "Grok 4.8, Claude Desktop & Google Updates",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch03.jpg",
+   "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
+  },
+  {
+   "startTime": 265.24,
+   "title": "Vague Prompts Trip Up Coding Agents",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch04.jpg",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+  },
+  {
+   "startTime": 348.94,
+   "title": "FastAPI Speaks MCP, Plus Agent Updates",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch05.jpg",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+  },
+  {
+   "startTime": 409.82,
+   "title": "Unsloth's New Quants Overthink Less",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch06.jpg",
+   "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs"
+  },
+  {
+   "startTime": 500.36,
+   "title": "Hinton Wants Open Weights Banned",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch07.jpg",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  },
+  {
+   "startTime": 585.78,
+   "title": "Claymation by Agent & Songs Split Into Stems",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch08.jpg",
+   "url": "https://github.com/fournarin/claymation"
+  },
+  {
+   "startTime": 653.38,
+   "title": "New AI Memory, a Chinese GPU & Faster Linux",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch09.jpg",
+   "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump"
+  },
+  {
+   "startTime": 704.48,
+   "title": "Repos: Decepticon, Argus, Cinetic & Echo Rescue",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch10.jpg",
+   "url": "https://github.com/Ray-lea/Argus"
+  },
+  {
+   "startTime": 766.08,
+   "title": "Stocks Slip, Chips Bounce Back",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch11.jpg",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-28-2026"
+  },
+  {
+   "startTime": 799.04,
+   "title": "Ansible Galaxy Was Breached",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch12.jpg",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise"
+  },
+  {
+   "startTime": 875.66,
+   "title": "OpenSSH 10.7 & Passport Keys Gone Wrong",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch13.jpg",
+   "url": "https://www.openssh.org/releasenotes.html"
+  },
+  {
+   "startTime": 924.78,
+   "title": "Chip Rules, WhatsApp, Switch 2 & a Slider Phone",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch14.jpg",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  },
+  {
+   "startTime": 983.0,
+   "title": "Fun: The Worm Everyone Got Wrong",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-29/2026-12-29-ch15.jpg",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+  }
+ ]
+}
