@@ -1,0 +1,107 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch00.jpg",
+   "url": "https://claude.ai/artifact/GE7sR7WNzKj128HJb3vCzk"
+  },
+  {
+   "startTime": 30.22,
+   "title": "Two Linux Bugs to Patch Today",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch01.jpg",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+  },
+  {
+   "startTime": 142.04,
+   "title": "Google Says Gemini Code Was Stolen",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch02.jpg",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "startTime": 225.3,
+   "title": "Umber Finch, Day Two",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch03.jpg",
+   "url": "https://objective-see.org/blog/blog_0x8B.html"
+  },
+  {
+   "startTime": 315.46,
+   "title": "Gemini Guardrails, Codex Resets & a Hearing",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch04.jpg",
+   "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+  },
+  {
+   "startTime": 391.28,
+   "title": "Coding Agents Do Better Without a Boss",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch05.jpg",
+   "url": "https://arxiv.org/abs/2612.34628"
+  },
+  {
+   "startTime": 471.9,
+   "title": "Hermes on iPhone, OpenCode & OpenClaw",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch06.jpg",
+   "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
+  },
+  {
+   "startTime": 530.5,
+   "title": "A Tiny Local Model & a Tinier Voice",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch07.jpg",
+   "url": "https://github.com/simeronAI/marlin"
+  },
+  {
+   "startTime": 617.0,
+   "title": "Agents That Draw Games and Cut Films",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch08.jpg",
+   "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+   "startTime": 668.32,
+   "title": "Waking Up Hidden GPU Cores",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch09.jpg",
+   "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  {
+   "startTime": 739.14,
+   "title": "A 96 GB Card, Linux on Macs & a Speedy Compiler",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch10.jpg",
+   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+  },
+  {
+   "startTime": 795.6,
+   "title": "Repos: Everything, NOCA & Trapman",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch11.jpg",
+   "url": "https://github.com/HeyPuter/everything"
+  },
+  {
+   "startTime": 868.72,
+   "title": "Checked by a Machine, Read by Nobody",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch12.jpg",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+  },
+  {
+   "startTime": 983.98,
+   "title": "The Marble Game That Won't Drop AI",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch13.jpg",
+   "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+  },
+  {
+   "startTime": 1084.36,
+   "title": "Chips Slide, Security Stocks Climb",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch14.jpg",
+   "url": "https://swingfolio.com/daily/us/2026-12-29/afternoon"
+  },
+  {
+   "startTime": 1116.12,
+   "title": "PlayStation Data, a Leaked Tape & Two Things to Check",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch15.jpg",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "startTime": 1191.54,
+   "title": "Fun: Mario Gets a Brain, Soulja Boy Gets Codex",
+   "img": "https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-30/2026-12-30-ch16.jpg",
+   "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram"
+  }
+ ]
+}

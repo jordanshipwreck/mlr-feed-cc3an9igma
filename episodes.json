@@ -1,5 +1,14 @@
 [
   {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "bytes": 29091105,
+    "duration": 1284.05,
+    "description": "Wed Dec 30 · covers Tue Dec 29.\n\nSlides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/GE7sR7WNzKj128HJb3vCzk\n\nTime breakdown\n00:30 Two Linux Bugs to Patch Today\n  https://wakefield.co/research/glibc-local-privilege-escalation\n02:22 Google Says Gemini Code Was Stolen\n  https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\n03:45 Umber Finch, Day Two\n  https://objective-see.org/blog/blog_0x8B.html\n05:15 Gemini Guardrails, Codex Resets & a Hearing\n  https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/\n06:31 Coding Agents Do Better Without a Boss\n  https://arxiv.org/abs/2612.34628\n07:51 Hermes on iPhone, OpenCode & OpenClaw\n  https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/\n08:50 A Tiny Local Model & a Tinier Voice\n  https://github.com/simeronAI/marlin\n10:17 Agents That Draw Games and Cut Films\n  https://github.com/0x0funky/agent-sprite-forge\n11:08 Waking Up Hidden GPU Cores\n  https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores\n12:19 A 96 GB Card, Linux on Macs & a Speedy Compiler\n  https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai\n13:15 Repos: Everything, NOCA & Trapman\n  https://github.com/HeyPuter/everything\n14:28 Checked by a Machine, Read by Nobody\n  https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/\n16:23 The Marble Game That Won't Drop AI\n  https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds\n18:04 Chips Slide, Security Stocks Climb\n  https://swingfolio.com/daily/us/2026-12-29/afternoon\n18:36 PlayStation Data, a Leaked Tape & Two Things to Check\n  https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n19:51 Fun: Mario Gets a Brain, Soulja Boy Gets Codex\n  https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram\n\nSlides for this episode (open while you listen): https://claude.ai/artifact/GE7sR7WNzKj128HJb3vCzk",
+    "asset": "morning-limit-reset-2026-12-30.mp3",
+    "chapters_url": "https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-30.json"
+  },
+  {
     "id": "2026-12-29",
     "date": "2026-12-29",
     "bytes": 24835949,
