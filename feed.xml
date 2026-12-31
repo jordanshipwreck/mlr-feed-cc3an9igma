@@ -8,7 +8,7 @@
   <description>Daily AI news for builders. Two hosts, Otis and Stella, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_episode.sh</generator>
-  <lastBuildDate>Wed, 30 Dec 2026 06:33:16 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:35:10 +0000</lastBuildDate>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:summary>Daily AI news for builders. Two hosts, Otis and Stella, break down what shipped, what broke, and what to try today. Contains explicit language and innuendo.</itunes:summary>
@@ -18,6 +18,108 @@
   <itunes:category text="Technology"/>
   <itunes:block>yes</itunes:block>
   <podcast:guid>0b21e8df-2e79-5dc6-a4e2-7f9e147439c3</podcast:guid>
+  <item>
+    <title>Morning Limit Reset · Dec 31, 2026</title>
+    <description>Thu Dec 31 · covers Wed Dec 30.
+
+Slides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX
+
+Time breakdown
+00:22 Fake MCP Servers Are Stealing Wallets
+  https://phoenix.security/fake-mcp-servers-mal-2026-22463/
+02:12 Spend Your ChatGPT Credits Today
+  https://smartscope.blog/en/blog/chatgpt-pro-200-62500-credits-2026/
+03:40 Your SSH Key Has an Expiry Date Now
+  https://csrc.nist.gov/projects/crypto-transitions
+05:10 Grok Learned From Claude
+  https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+06:53 Grok 5, for a Chosen Few
+  https://news.sulat.com/2026/12/31/grok-5-beta/
+07:11 Anthropic Got a Visit, Too
+  https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026
+08:29 Claude Desktop: Two More Checks
+  https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/
+09:50 Safer Installs and Charts in Your Terminal
+  https://github.com/openclaw/openclaw/releases/tag/v2026.12.24
+10:42 A Whole Studio on Your Own Machine
+  https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta
+11:48 Teaching a Model to Keep Shorter Notes
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype
+13:10 Five Hundred Outfits for the Mona Lisa
+  https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
+14:16 The Chinese Card Gets Its First Score
+  https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test
+15:26 Plugins, Fast Rust and a Bad Trip
+  https://github.com/cursor/plugins
+16:26 Who Owns Six Years of Screenshots?
+  https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/
+18:23 Red Again, Except the Locksmiths
+  https://swingfolio.com/daily/us/2026-12-30/afternoon
+18:59 Leaky Keys and a Very Expensive Bug
+  https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+20:24 Can I Speak to a Human?
+  https://www.yahoo.com/news/politics/articles/california-law-makes-easier-bypass-195037802.html
+21:13 Windows on a Mac, a New Browser on Windows
+  https://www.notebookcheck.net/Free-app-now-runs-Windows-11-programs-on-Macs-and-Linux-PCs-as-well-as-Android-phones.1492628.0.html
+22:10 Fun: Windows on a PlayStation, a MacBook Accordion
+  https://rgsilva.com/blog/ps2-nt/
+
+Slides for this episode (open while you listen): https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX</description>
+    <content:encoded><![CDATA[<p>Thu Dec 31 · covers Wed Dec 30.</p><p>Slides and full details for every story (specs, benchmarks, links): <a href="https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX">https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX</a></p><p><strong>Time breakdown</strong></p><ul><li>00:22 <a href="https://phoenix.security/fake-mcp-servers-mal-2026-22463/">Fake MCP Servers Are Stealing Wallets</a></li><li>02:12 <a href="https://smartscope.blog/en/blog/chatgpt-pro-200-62500-credits-2026/">Spend Your ChatGPT Credits Today</a></li><li>03:40 <a href="https://csrc.nist.gov/projects/crypto-transitions">Your SSH Key Has an Expiry Date Now</a></li><li>05:10 <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">Grok Learned From Claude</a></li><li>06:53 <a href="https://news.sulat.com/2026/12/31/grok-5-beta/">Grok 5, for a Chosen Few</a></li><li>07:11 <a href="https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026">Anthropic Got a Visit, Too</a></li><li>08:29 <a href="https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/">Claude Desktop: Two More Checks</a></li><li>09:50 <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.24">Safer Installs and Charts in Your Terminal</a></li><li>10:42 <a href="https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta">A Whole Studio on Your Own Machine</a></li><li>11:48 <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype">Teaching a Model to Keep Shorter Notes</a></li><li>13:10 <a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">Five Hundred Outfits for the Mona Lisa</a></li><li>14:16 <a href="https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test">The Chinese Card Gets Its First Score</a></li><li>15:26 <a href="https://github.com/cursor/plugins">Plugins, Fast Rust and a Bad Trip</a></li><li>16:26 <a href="https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/">Who Owns Six Years of Screenshots?</a></li><li>18:23 <a href="https://swingfolio.com/daily/us/2026-12-30/afternoon">Red Again, Except the Locksmiths</a></li><li>18:59 <a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/">Leaky Keys and a Very Expensive Bug</a></li><li>20:24 <a href="https://www.yahoo.com/news/politics/articles/california-law-makes-easier-bypass-195037802.html">Can I Speak to a Human?</a></li><li>21:13 <a href="https://www.notebookcheck.net/Free-app-now-runs-Windows-11-programs-on-Macs-and-Linux-PCs-as-well-as-Android-phones.1492628.0.html">Windows on a Mac, a New Browser on Windows</a></li><li>22:10 <a href="https://rgsilva.com/blog/ps2-nt/">Fun: Windows on a PlayStation, a MacBook Accordion</a></li></ul><p>Slides for this episode (open while you listen): <a href="https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX">https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX</a></p>]]></content:encoded>
+    <itunes:summary>Thu Dec 31 · covers Wed Dec 30.
+
+Slides and full details for every story (specs, benchmarks, links): https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX
+
+Time breakdown
+00:22 Fake MCP Servers Are Stealing Wallets
+  https://phoenix.security/fake-mcp-servers-mal-2026-22463/
+02:12 Spend Your ChatGPT Credits Today
+  https://smartscope.blog/en/blog/chatgpt-pro-200-62500-credits-2026/
+03:40 Your SSH Key Has an Expiry Date Now
+  https://csrc.nist.gov/projects/crypto-transitions
+05:10 Grok Learned From Claude
+  https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
+06:53 Grok 5, for a Chosen Few
+  https://news.sulat.com/2026/12/31/grok-5-beta/
+07:11 Anthropic Got a Visit, Too
+  https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026
+08:29 Claude Desktop: Two More Checks
+  https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/
+09:50 Safer Installs and Charts in Your Terminal
+  https://github.com/openclaw/openclaw/releases/tag/v2026.12.24
+10:42 A Whole Studio on Your Own Machine
+  https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta
+11:48 Teaching a Model to Keep Shorter Notes
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype
+13:10 Five Hundred Outfits for the Mona Lisa
+  https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
+14:16 The Chinese Card Gets Its First Score
+  https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test
+15:26 Plugins, Fast Rust and a Bad Trip
+  https://github.com/cursor/plugins
+16:26 Who Owns Six Years of Screenshots?
+  https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/
+18:23 Red Again, Except the Locksmiths
+  https://swingfolio.com/daily/us/2026-12-30/afternoon
+18:59 Leaky Keys and a Very Expensive Bug
+  https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+20:24 Can I Speak to a Human?
+  https://www.yahoo.com/news/politics/articles/california-law-makes-easier-bypass-195037802.html
+21:13 Windows on a Mac, a New Browser on Windows
+  https://www.notebookcheck.net/Free-app-now-runs-Windows-11-programs-on-Macs-and-Linux-PCs-as-well-as-Android-phones.1492628.0.html
+22:10 Fun: Windows on a PlayStation, a MacBook Accordion
+  https://rgsilva.com/blog/ps2-nt/
+
+Slides for this episode (open while you listen): https://claude.ai/artifact/8LVCY2EKw2VX5Bm8NC1UTX</itunes:summary>
+    <pubDate>Thu, 31 Dec 2026 04:00:00 -0600</pubDate>
+    <guid isPermaLink="false">mlr-2026-12-31</guid>
+    <enclosure url="https://github.com/jordanshipwreck/mlr-feed-cc3an9igma/releases/download/ep-2026-12-31/morning-limit-reset-2026-12-31.mp3" length="31804936" type="audio/mpeg"/>
+    <itunes:duration>23:34</itunes:duration>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/cover-v8.jpg"/>
+    <podcast:chapters url="https://jordanshipwreck.github.io/mlr-feed-cc3an9igma/chapters/2026-12-31.json" type="application/json+chapters"/>
+  </item>
   <item>
     <title>Morning Limit Reset · Dec 30, 2026</title>
     <description>Wed Dec 30 · covers Tue Dec 29.
